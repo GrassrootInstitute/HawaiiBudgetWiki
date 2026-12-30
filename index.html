@@ -6,7 +6,7 @@
 <title>HawaiiBudgetWiki</title>
 <meta name="description" content="Hawaii’s state budget, one page for each of its 270 programs. Each page says what the program is supposed to do and what it actually does, what the governor is asking for in fiscal years 2028 and 2029, how its budget, spending and jobs have changed since 2011, whether it met its goals, and what audits, hearings and news reports found. Each is being rated Low, Mid or High on 38 questions, such as empty jobs and unspent money.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="wiki.css?v=5642ddb8">
+<link rel="stylesheet" href="wiki.css?v=6e7b7a8b">
 <script>document.documentElement.className = 'js'</script>
 </head>
 <body>
@@ -56,10 +56,10 @@
 </main>
 <main id="list" class="in" hidden></main>
 <main id="page" class="in" hidden></main>
-<footer class="in"><p id="foot">These pages are the research drafts as of Dec. 22, 2026, written on the governor’s request for fiscal years 2028 and 2029. Underlined numbers open the page or the source note they came from.</p></footer>
+<footer class="in"><p id="foot">These pages are the research drafts as of Dec. 22, 2026, written on the governor’s request for fiscal years 2028 and 2029. Underlined numbers open the page or the source note they came from. The ratings are as of Dec. 30, 2026.</p></footer>
 <aside id="src" role="dialog" aria-label="Source" hidden><h2>Where this comes from</h2><button id="shut">Close</button><div id="srcb"></div></aside>
 
-<script src="wiki-data.js?v=5642ddb8" onerror="document.documentElement.className = ''"></script>
+<script src="wiki-data.js?v=6e7b7a8b" onerror="document.documentElement.className = ''"></script>
 <script>
 {
 const $ = id => document.getElementById(id), D = window.WIKI || JSON.parse($('data').textContent), by = {sample: D.sample};
@@ -249,7 +249,7 @@ function go(h) {
   const row = view === 'page' && b && $('page').querySelector(`.rr[data-r="${b.slice(1)}"]`); // nothing to read on this one yet, so point to it in the list
   if (row && row.offsetParent) { row.scrollIntoView({block: 'nearest'}); flash(row); }
 }
-$('foot').textContent = `These pages are the research drafts as of ${D.asOf}, written on the governor’s request for fiscal years 2028 and 2029. Underlined numbers open the page or the source note they came from.`;
+$('foot').textContent = `These pages are the research drafts as of ${D.asOf}, written on the governor’s request for fiscal years 2028 and 2029. Underlined numbers open the page or the source note they came from. The ratings are as of ${D.rated}.`;
 document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); nav(a.getAttribute('href').slice(1)); });
 addEventListener('popstate', () => go(location.hash.slice(1))); history.scrollRestoration = 'manual'; filter(); go(location.hash.slice(1)); document.documentElement.classList.add('on');
 
