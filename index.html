@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HawaiiBudgetWiki</title>
-<meta name="description" content="Hawaii’s state budget, one page for each of its 270 programs. Each page says what the program is supposed to do and what it actually does, what the governor is asking for in fiscal years 2028 and 2029, how its budget, spending and jobs have changed since 2011, whether it met its goals, and what audits, hearings and news reports found.">
+<meta name="description" content="Hawaii’s state budget, one page for each of its 270 programs. Each page says what the program is supposed to do and what it actually does, what the governor is asking for in fiscal years 2028 and 2029, how its budget, spending and jobs have changed since 2011, whether it met its goals, and what audits, hearings and news reports found. Each is being rated Low, Mid or High on 38 questions, such as empty jobs and unspent money.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="wiki.css?v=d731ef53">
+<link rel="stylesheet" href="wiki.css?v=22cc52c6">
 <script>document.documentElement.className = 'js'</script>
 </head>
 <body>
@@ -18,7 +18,7 @@
 
 <main id="home" class="in">
  <h1 id="ttl">270 state programs</h1>
- <p class="sub" id="sofar">Hawaii’s state budget, one page for each of its 270 programs. Each page says what the program is supposed to do and what it actually does, what the governor is asking for in fiscal years 2028 and 2029, how its budget, spending and jobs have changed since 2011, whether it met its goals, and what audits, hearings and news reports found. These are research drafts.</p>
+ <p class="sub" id="sofar">Hawaii’s state budget, one page for each of its 270 programs. Each page says what the program is supposed to do and what it actually does, what the governor is asking for in fiscal years 2028 and 2029, how its budget, spending and jobs have changed since 2011, whether it met its goals, and what audits, hearings and news reports found. Each is being rated Low, Mid or High on 38 questions, such as empty jobs and unspent money. These are research drafts.</p>
  <p id="wait">Loading the table.</p>
  <div class="tools">
   <div class="seg"><a href="#" id="asR">Ratings</a><a href="#over-time" id="asT">Over time</a></div>
@@ -59,10 +59,11 @@
 <footer class="in"><p id="foot">These pages are the research drafts as of Dec. 22, 2026, written on the governor’s request for fiscal years 2028 and 2029. Underlined numbers open the page or the source note they came from.</p></footer>
 <aside id="src" role="dialog" aria-label="Source" hidden><h2>Where this comes from</h2><button id="shut">Close</button><div id="srcb"></div></aside>
 
-<script src="wiki-data.js?v=d731ef53" onerror="document.documentElement.className = ''"></script>
+<script src="wiki-data.js?v=22cc52c6" onerror="document.documentElement.className = ''"></script>
 <script>
 {
-const $ = id => document.getElementById(id), D = WIKI, by = {sample: D.sample};
+const $ = id => document.getElementById(id), D = window.WIKI || JSON.parse($('data').textContent), by = {sample: D.sample};
+D.ratings ??= {};
 const G = D.groups.map((g, i) => D.dimensions.filter(d => d.group === i)), dims = G.flat();
 D.chapters.forEach((c, i) => { by[c.c] = c; c.i = i; });
 const esc = s => String(s).replace(/[&<>"]/g, x => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[x]));
@@ -70,9 +71,9 @@ const got = (code, id) => (D.ratings[code] || {})[id], cls = r => r ? r.v.toLowe
 const says = r => !r ? 'Not rated yet' : r.v === 'None' ? 'Not enough evidence' : r.v;
 const num = d => d.also ? d.id + ', ' + d.also : d.id;
 const across = (cell, gap) => G.map((ds, i) => (i ? gap : '') + ds.map(cell).join('')).join('');
-const rated = Object.values(D.ratings).reduce((n, r) => n + Object.keys(r).length, 0);
-const HEAD = {'': [`${D.chapters.length} state programs, ${dims.length} ratings each`, 'Red means look here. ' + (rated ? `${rated.toLocaleString('en-US')} of ${(D.chapters.length * dims.length).toLocaleString('en-US')} boxes are rated so far. Click a program to read about it.` : 'Nothing is rated yet. Click a program to read about it' + (D.sample ? ', or <a href="#sample">see a sample page</a> with ratings filled in.' : '.'))],
-  'over-time': [`${D.chapters.length} state programs, 2011 to 2026`, 'Black is what happened each year. Gray is what it’s measured against. The number is the gap in 2026. Click one to see every year.']};
+const rated = () => Object.values(D.ratings).reduce((n, r) => n + Object.keys(r).length, 0);
+const HEAD = () => ({'': [`${D.chapters.length} state programs, ${dims.length} ratings each`, 'Red means look here. ' + (rated() ? `${rated().toLocaleString('en-US')} of ${(D.chapters.length * dims.length).toLocaleString('en-US')} boxes are rated so far. Click a program to read about it.` : 'Nothing is rated yet. Click a program to read about it' + (D.sample ? ', or <a href="#sample">see a sample page</a> with ratings filled in.' : '.'))],
+  'over-time': [`${D.chapters.length} state programs, 2011 to 2026`, 'Black is what happened each year. Gray is what it’s measured against. The number is the gap in 2026. Click one to see every year.']});
 document.documentElement.style.setProperty('--n', dims.length); $('t').style.setProperty('--cols', G.map(ds => `repeat(${ds.length},minmax(0,1fr))`).join(' .55rem '));
 let view = 'home', mode = '', find = '';
 const homeY = {};
@@ -163,7 +164,7 @@ $('page').addEventListener('pointerout', e => { const el = e.target.closest('.pl
 $('page').addEventListener('keydown', e => { const el = e.target.closest('.plot'), d = {ArrowLeft: -1, ArrowRight: 1}[e.key]; if (el && d) { e.preventDefault(); mark(el, Math.max(0, Math.min(NY - 1, +el.dataset.i + d)), 1); } });
 
 const bare = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u02bb‘’'`]/g, ''), words = s => ' ' + bare(s).replace(/[^a-z0-9]+/g, ' ').trim(); // so lihue finds Līhuʻe
-const name = c => c.z ??= bare(c.c + ' ' + c.k + ' ' + c.t + ' ' + c.d), does = c => c.u ??= words(c.p[0]), text = c => c.x ??= bare([c.v ? c.v[0] : '', c.a, c.q, ...Object.values(c.b), c.w].join(' ').replace(/<[^>]+>/g, ' '));
+const name = c => c.z ??= bare(c.c + ' ' + c.k + ' ' + c.t + ' ' + c.d), does = c => c.u ??= words(c.p[0]), text = c => c.x ??= bare([c.v ? c.v[0] : '', c.a, c.q, ...Object.values(D.ratings[c.c] || {}).map(r => r.w), ...Object.values(c.b), c.w].join(' ').replace(/<[^>]+>/g, ' '));
 function filter() {
   const q = bare($('q').value.trim()), dep = $('dept').value, w = q.split(/\s+/);
   const inDep = c => !dep || c.d === dep, named = c => w.every(x => name(c).includes(x) || words(x) > ' ' && does(c).includes(words(x))); // its name, or a word that starts like that in what it's supposed to do
@@ -198,14 +199,14 @@ function chapter(c) {
   const tally = ks => and(ks.map(k => [sorted.filter(d => kind(d) === k).length, k === 'none' ? 'without enough evidence' : k]).filter(x => x[0]).map(x => x.join(' ')));
   const all = tally(['low', 'mid', 'high', 'none']), others = tally(['mid', 'high', 'none']);
   const note = !all ? 'Nothing is rated yet, so there are no red sections. This is the research so far.' : (low.length ? '' : 'Nothing here is rated low. ') + (others ? `Also rated: ${others}.<span class="wide"> Click one in the ratings list to read it here.</span>` : '');
-  const acts = c.v ? `<p><b>What it actually does</b>${c.v[0].replace(/\/@(\w+)/g, (_, k) => '/r' + shows[k].id)}</p>
+  const acts = c.v ? `<p><b>What it actually does</b>${c.v[0].replace(/(href="#\w+)\/@(\w+)/g, (_, a, k) => a + (shows[k] ? '/r' + shows[k].id : ''))}</p>
 <p class="by">Updated ${c.v[1]}. Related ratings: ${c.v[2].map(id => dims.find(d => d.id === id)).map(d => `<a href="${opens(d) ? url + 'r' : '#ratings/'}${d.id}">${esc(d.name)}</a>`).join(', ')}.</p>
 ` : '';
   const row = d => kind(d) === 'low' ? `<a class="rr low" href="${url}r${d.id}" title="Low"><i class="k low"></i><span>${esc(d.name)}</span></a>` : opens(d) ? `<button class="rr" data-r="${d.id}" aria-expanded="false" title="${says(R[d.id])}"><i class="k ${kind(d)}"></i><span>${esc(d.name)}</span></button>` : `<div class="rr off" data-r="${d.id}" title="${esc(later(d))}"><i class="k"></i><span>${esc(d.name)}</span></div>`;
   $('page').innerHTML = `<div class="cols"><article>${c.r ? '<p class="sample"><b>Sample page.</b> The program, numbers and ratings are made up to show how a finished page will look.</p>' : ''}
-<p class="crumb"><a href="#${mode}">All programs</a> / ${esc(c.d)}</p><h1>${esc(c.t)}</h1>
+<p class="crumb"><a href="#${mode}">All programs</a> / ${esc(c.d)}</p><h1>${esc(c.t)}</h1>${c.r ? '' : `<p class="pcode">${c.c}</p>`}
 <div class="top"><p><b>What it’s supposed to do</b>${esc(c.p[0])}${c.p[1] ? ` <a class="own" href="${c.p[1]}" target="_blank" rel="noopener">${c.p[2] ? 'In the state’s words, from last year’s budget' : 'In the state’s words'}</a>` : ''}</p>
-${acts}<p><b>What lawmakers should do</b>${c.a}</p></div>${c.r ? '' : `<p class="meta">${c.c}. ${esc(c.s)} on the governor’s request for fiscal years 2028 and 2029.${D.open ? ` <a href="${c.c}.html">Plain page for bots</a>` : ''}</p>`}
+${acts}<p><b>What lawmakers should do</b>${c.a}</p></div>${c.r ? '' : `<p class="meta">${esc(c.s)} on the governor’s request for fiscal years 2028 and 2029.${D.open ? ` <a href="${c.c}.html">Plain page for bots</a>` : ''}</p>`}
 <a class="strip" href="${url}more"><span>${dims.map(d => `<i class="k ${kind(d)}"></i>`).join('')}</span><b>${all || 'None rated yet'}</b></a>
 <section class="sec" id="request"><h2>The governor’s request</h2>${c.q}</section>
 ${low.map(d => `<section class="sec" id="r${d.id}"><h2>${name(d)}<span>Low</span></h2>${body(d)}</section>`).join('')}
@@ -236,7 +237,7 @@ function go(h) {
   const [a, b] = decodeURIComponent(h).split('/'); shut();
   if (view === 'home') homeY[mode] = scrollY;
   view = a === 'ratings' ? 'list' : by[a] ? 'page' : 'home';
-  if (view === 'home') { mode = a === 'over-time' ? a : ''; if (mode) timeTable(); $('t').hidden = $('key').hidden = !!mode; $('tt').hidden = !mode; [$('ttl').textContent, $('sofar').innerHTML] = HEAD[mode]; $('asR').ariaCurrent = mode ? null : 'true'; $('asT').ariaCurrent = mode ? 'true' : null; }
+  if (view === 'home') { mode = a === 'over-time' ? a : ''; if (mode) timeTable(); $('t').hidden = $('key').hidden = !!mode; $('tt').hidden = !mode; [$('ttl').textContent, $('sofar').innerHTML] = HEAD()[mode]; $('asR').ariaCurrent = mode ? null : 'true'; $('asT').ariaCurrent = mode ? 'true' : null; }
   ['home', 'list', 'page'].forEach(v => $(v).hidden = v !== view);
   $('navP').href = '#' + mode; $('navP').ariaCurrent = view === 'home' ? 'page' : null; $('navR').ariaCurrent = view === 'list' ? 'page' : null;
   document.title = view === 'page' ? by[a].t + ' | HawaiiBudgetWiki' : 'HawaiiBudgetWiki';
@@ -251,6 +252,7 @@ function go(h) {
 $('foot').textContent = `These pages are the research drafts as of ${D.asOf}, written on the governor’s request for fiscal years 2028 and 2029. Underlined numbers open the page or the source note they came from.`;
 document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); nav(a.getAttribute('href').slice(1)); });
 addEventListener('popstate', () => go(location.hash.slice(1))); history.scrollRestoration = 'manual'; filter(); go(location.hash.slice(1)); document.documentElement.classList.add('on');
+
 }
 </script>
 </body>

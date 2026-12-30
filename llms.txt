@@ -1,6 +1,6 @@
 # HawaiiBudgetWiki
 
-> Hawaii’s state budget, one page for each of its 270 programs. Each page says what the program is supposed to do and what it actually does, what the governor is asking for in fiscal years 2028 and 2029, how its budget, spending and jobs have changed since 2011, whether it met its goals, and what audits, hearings and news reports found. Numbers link to the state's own PDFs, at the page they came from.
+> Hawaii’s state budget, one page for each of its 270 programs. Each page says what the program is supposed to do and what it actually does, what the governor is asking for in fiscal years 2028 and 2029, how its budget, spending and jobs have changed since 2011, whether it met its goals, and what audits, hearings and news reports found. Each is being rated Low, Mid or High on 38 questions, such as empty jobs and unspent money. Numbers link to the state's own PDFs, at the page they came from.
 
 These are research drafts as of Dec. 22, 2026. The page for AGS871, Campaign Spending Commission, is still being reviewed, so it has only the state's own numbers.
 
@@ -13,7 +13,8 @@ How to read the numbers:
 
 ## Lists
 
-- [The 38 ratings](https://grassrootinstitute.github.io/HawaiiBudgetWiki/ratings.html): what each one looks at, what Low means and which programs have each grade so far
+- [The 38 ratings](https://grassrootinstitute.github.io/HawaiiBudgetWiki/ratings.html): what each one looks at, what Low means and links to the programs with each grade so far
+- [Every grade](https://grassrootinstitute.github.io/HawaiiBudgetWiki/grades.csv): one row per program and one column per rating. L is Low, M is Mid, H is High, N is not enough evidence and blank is not rated yet. The reasons are on each program's page
 - [Purposes](https://grassrootinstitute.github.io/HawaiiBudgetWiki/purposes.txt): what each program is supposed to do, one line each
 
 ## Accounting & General Services

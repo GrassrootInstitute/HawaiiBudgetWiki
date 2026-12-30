@@ -120,6 +120,7 @@ svg .b{stroke:#8f8f8f;stroke-width:2}svg .a{stroke:var(--ink);stroke-width:2.5}s
 article{padding-top:1.1rem;max-width:40rem}
 .sample{margin:0 0 1.2rem;padding:.5rem .8rem;border:2px solid var(--ink)}
 .crumb{font-size:.88rem;color:var(--mute);margin:0 0 .8rem}
+.pcode{margin:.3rem 0 0;font-size:1.18rem;font-weight:600;line-height:1.3;color:var(--mute)}
 #page h1{font-size:clamp(1.65rem,1.1rem + 1.7vw,2.3rem);line-height:1.1}
 .top{margin:.9rem 0 .8rem}
 .top p{font-size:1.18rem;line-height:1.4;margin:0;text-wrap:pretty}
@@ -230,5 +231,6 @@ footer p{max-width:50rem;margin:0;padding-top:.9rem;border-top:1px solid var(--l
 .doc .top .by{margin-top:.3rem}
 .doc .cite{font-size:.92rem;color:var(--mute);overflow-wrap:anywhere}
 .doc dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.35rem 1.2rem;margin:.8rem 0 0;font-size:.92rem}
+.doc .list{list-style:none;margin:.4rem 0 0;padding:0}.doc .list li{padding:.2rem 0}
 .doc .rate{margin:.6rem 0 0;padding-top:.6rem;border-top:1px solid var(--line)}
 :target{scroll-margin-top:1rem}.cite:target,.rate:target{background:#e3ebf4;box-shadow:0 0 0 6px #e3ebf4}
