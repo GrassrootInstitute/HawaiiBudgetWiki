@@ -1,0 +1,349 @@
+# HawaiiBudgetWiki
+
+> Hawaii’s state budget, one page for each of its 270 programs. Each page says what the program is supposed to do and what it actually does, what the governor is asking for in fiscal years 2028 and 2029, how its budget, spending and jobs have changed since 2011, whether it met its goals, and what audits, hearings and news reports found. Numbers link to the state's own PDFs, at the page they came from.
+
+These are research drafts as of Dec. 22, 2026. Nothing is rated yet. The page for AGS871, Campaign Spending Commission, is still being reviewed, so it has only the state's own numbers.
+
+Every page listed here is plain HTML that needs no JavaScript. A program's page is its code plus .html, so AGR132 is https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR132.html. A link that ends in #AGR132 is the same page with charts, for people.
+
+How to read the numbers:
+- A fiscal year is named for the year it ends. Fiscal 2026 ran from July 1, 2025, to June 30, 2026.
+- Yearly dollars are in thousands. They cover all funds, but not construction.
+- Yearly jobs are permanent ones only.
+
+## Ratings
+
+- [The 38 ratings](https://grassrootinstitute.github.io/HawaiiBudgetWiki/ratings.html): what each one looks at, and what Low means
+
+## Accounting & General Services
+
+- [AGS101: Accounting System Development and Maintenance](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS101.html): Build, run and improve the accounting systems that state agencies use.
+- [AGS102: Expenditure Examination](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS102.html): Check the state’s bills and payrolls before the money goes out, so each payment is legal, correct and on time.
+- [AGS103: Recording and Reporting](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS103.html): Keep the state’s official books and publish its yearly financial report.
+- [AGS104: Internal Post Audit](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS104.html): Audit state departments and their contracts, and help departments fix weak spots in how they manage money and work.
+- [AGS105: Enforcement of Information Practices](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS105.html): Protect the public’s right to see government records and attend public meetings, by settling disputes and teaching agencies the rules.
+- [AGS111: Archives – Records Management](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS111.html): Save the state’s historic records, open them to the public, and help agencies manage the records they still use.
+- [AGS131: Enterprise Technology Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS131.html): Run the computer, data and phone systems that state agencies share, and oversee the executive branch’s technology projects.
+- [AGS203: State Risk Management and Insurance Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS203.html): Protect the state from big losses by managing its insurance and claims, and by finding ways to prevent accidents and damage.
+- [AGS211: Land Survey](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS211.html): Survey and map government land, and check land maps before they become official records.
+- [AGS221: Public Works-Planning, Design and Construction](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS221.html): Plan, design and build state buildings and other public facilities, and manage state office space.
+- [AGS223: Office Leasing](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS223.html): Find, lease and manage private office space for state departments.
+- [AGS231: Central Services – Custodial Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS231.html): Clean and manage state buildings for the people who work in and visit them.
+- [AGS232: Central Services – Grounds Maintenance](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS232.html): Take care of the grounds around state buildings, including landscaping, tree trimming and trash pickup.
+- [AGS233: Central Services – Building Repairs and Alterations](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS233.html): Repair and maintain state buildings, including libraries, health centers and civic centers.
+- [AGS234: Central Services – Cemetery Management Office](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS234.html): Care for state-owned cemeteries and keep the records of who is buried there.
+- [AGS240: State Procurement](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS240.html): Set the rules for how state and county agencies buy things, so bidding is open and taxpayers get good value.
+- [AGS244: Surplus Property Management](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS244.html): Get surplus state and federal property to agencies, nonprofits and others who can still use it, so less is thrown out.
+- [AGS251: Automotive Management – Motor Pool](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS251.html): Provide and maintain a shared pool of vehicles for state workers to use on official business.
+- [AGS252: Automotive Management – Parking Control](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS252.html): Manage parking at state facilities, including assigning stalls, collecting fees, enforcing the rules and maintaining the lots.
+- [AGS807: School Repair and Maintenance, Neighbor Island Districts](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS807.html): Repair and maintain public schools on Hawaiʻi Island, Maui, Molokaʻi, Lānaʻi and Kauaʻi.
+- [AGS820: Hawaiʻi Broadband Office](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS820.html): Bring fast, affordable internet to more of Hawaiʻi by finding the gaps and coordinating public and private projects.
+- [AGS871: Campaign Spending Commission](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS871.html): Show the public who funds political campaigns and how the money is spent, investigate violations, and run public campaign funding.
+- [AGS879: Office of Elections](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS879.html): Run state elections, help the counties run theirs, and encourage people to register and vote.
+- [AGS891: 911 Board](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS891.html): Collect a monthly 911 fee from cellphone and internet phone companies, and use it to pay for equipment at 911 call centers.
+- [AGS892: State Building Code Council](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS892.html): Adopt and update the building codes used across the state.
+- [AGS901: General Administrative Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGS901.html): Run the Department of Accounting and General Services, including its policy, budget and hiring.
+
+## Agriculture & Biosecurity
+
+- [AGR101: Financial Assistance for Agriculture](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR101.html): Lend money to farmers, ranchers, fish farmers and food makers who can’t get private loans, and back some private loans so lenders will make them.
+- [AGR122: Plant Pest and Disease Control](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR122.html): Keep harmful insects, weeds and plant diseases out of Hawaiʻi by inspecting what arrives by air and sea, and control the ones that get in.
+- [AGR131: Rabies Quarantine](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR131.html): Keep rabies out of Hawaiʻi by checking dogs and cats when they arrive and quarantining the ones that haven’t met the rules.
+- [AGR132: Animal Disease Control](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR132.html): Keep livestock and poultry free of serious diseases by watching for outbreaks, running lab tests and controlling how animals are moved.
+- [AGR141: Agricultural Resource Management](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR141.html): Supply farmers with irrigation water, farmland, and shared places to process produce and livestock.
+- [AGR151: Quality and Price Assurance](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR151.html): Inspect and grade farm products, license produce dealers, and keep dairies stable by setting milk quotas and the price farmers get for their milk.
+- [AGR153: Aquaculture Development](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR153.html): Help fish farms and other aquaculture businesses start and grow with advice on permits, disease and marketing.
+- [AGR171: Agricultural Development and Marketing](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR171.html): Help farmers and ranchers earn more by promoting local products, finding new markets and collecting farm data.
+- [AGR192: General Administration for Agriculture](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR192.html): Run the Department of Agriculture and Biosecurity, including its policy, planning, budget and hiring.
+- [AGR812: Measurement Standards](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR812.html): Check that gas pumps, store scales, taxi meters and price tags are accurate, so neither buyers nor sellers get shortchanged.
+- [AGR846: Pesticides](https://grassrootinstitute.github.io/HawaiiBudgetWiki/AGR846.html): Limit the harm pesticides can do to people and nature by licensing the products, and by testing and certifying people who sell or use the restricted ones.
+
+## Attorney General
+
+- [ATG100: Legal Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/ATG100.html): Serve as the state government’s lawyers by giving legal advice, representing it in court, and investigating crimes and other violations.
+- [ATG103: Hawaiʻi Correctional System Oversight Commission](https://grassrootinstitute.github.io/HawaiiBudgetWiki/ATG103.html): Watch over Hawaiʻi’s jails and prisons by visiting them, investigating complaints, helping set limits on crowding and pushing for rehabilitation.
+- [ATG105: Law Enforcement Standards Board](https://grassrootinstitute.github.io/HawaiiBudgetWiki/ATG105.html): Set statewide training and conduct standards for law enforcement officers, and certify the ones who meet them.
+- [ATG231: State Criminal Justice Information and Identification](https://grassrootinstitute.github.io/HawaiiBudgetWiki/ATG231.html): Keep the state’s criminal records, fingerprint files and sex offender registry, and run background checks.
+- [ATG500: Child Support Enforcement Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/ATG500.html): Get parents to pay the child support they owe by finding them, enforcing court orders and sending the money to families.
+
+## Budget & Finance
+
+- [BUF101: Departmental Administration and Budget Division](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF101.html): Put together the governor’s budget, keep track of the state’s finances, and pass rail tax money on to Honolulu.
+- [BUF103: Vacation Payout – Statewide](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF103.html): Cover vacation payouts to state workers from one central account, including workers at the schools and the university.
+- [BUF115: Financial Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF115.html): Manage the state’s cash, investments and borrowing, and return unclaimed money and property to its owners.
+- [BUF141: Employees’ Retirement System](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF141.html): Run the pension system for state and county workers, including investing its money and paying benefits.
+- [BUF143: Hawaiʻi Employer-Union Trust Fund](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF143.html): Run the health and life insurance plans for state and county workers, retirees and their families.
+- [BUF151: Office of the Public Defender](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF151.html): Defend people who can’t afford a lawyer in criminal, family, parole and mental commitment cases.
+- [BUF721: Debt Service Payments – State](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF721.html): Make the payments on money the state has borrowed, other than for public schools and the University of Hawaiʻi.
+- [BUF725: Debt Service Payments – DOE](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF725.html): Make the payments on money the state borrowed to build and fix public schools.
+- [BUF728: Debt Service Payments – UH](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF728.html): Make the payments on money the state borrowed for construction at the University of Hawaiʻi.
+- [BUF741: Retirement Benefits – State](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF741.html): Pay the employer’s share of pensions, Social Security and Medicare for state workers outside the schools and the university.
+- [BUF745: Retirement Benefits – DOE](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF745.html): Pay the employer’s share of pensions, Social Security and Medicare for public school workers.
+- [BUF748: Retirement Benefits – UH](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF748.html): Pay the employer’s share of pensions, Social Security and Medicare for University of Hawaiʻi workers.
+- [BUF761: Health Premium Payments – State](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF761.html): Pay the employer’s share of health insurance for state workers outside the schools and the university, and for their families.
+- [BUF762: Health Premium Payments for ARC](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF762.html): Pay for retired state workers’ health insurance and set money aside for those who will retire, in a yearly amount an actuary sets.
+- [BUF765: Health Premium Payments – DOE](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF765.html): Pay the employer’s share of health insurance for public and charter school workers and their families.
+- [BUF768: Health Premium Payments – UH](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BUF768.html): Pay the employer’s share of health insurance for University of Hawaiʻi workers and their families.
+
+## Business, Economic Development & Tourism
+
+- [BED100: Strategic Marketing and Support](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED100.html): Help local businesses start, grow and export, through loans, grants, tax breaks and trade promotion.
+- [BED105: Creative Industries Division](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED105.html): Grow Hawaiʻi’s film, media, music, design and fashion industries through incentives, facilities and training.
+- [BED107: Foreign Trade Zone](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED107.html): Run Hawaiʻi’s foreign trade zone, which offers warehouses, offices and other space to companies that import and export.
+- [BED113: Hawaiʻi Tourism Authority – Administration and Governance](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED113.html): Market Hawaiʻi to visitors, attract conventions and events, and manage tourism’s effects on residents and the islands.
+- [BED120: Hawaiʻi State Energy Office](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED120.html): Push the state toward energy efficiency, renewable power and cleaner transportation through research, policy advice and help with projects.
+- [BED130: Economic Planning and Research](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED130.html): Study and forecast Hawaiʻi’s economy, and publish data on business, jobs, tourism and population.
+- [BED138: Hawaiʻi Green Infrastructure Authority](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED138.html): Lend to households, small businesses and nonprofits that have trouble getting a bank loan, first for clean energy and now for other needs too.
+- [BED142: General Support for Economic Development](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED142.html): Run the Department of Business, Economic Development and Tourism, check how new rules would affect small businesses, and work with the military on community issues.
+- [BED143: Hawaiʻi Technology Development Corporation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED143.html): Help technology and manufacturing companies start and grow with work space, training and matching grants.
+- [BED144: Statewide Planning and Coordination](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED144.html): Guide planning for land and coastal areas statewide, and rule on requests to change how large pieces of land may be used.
+- [BED146: Natural Energy Laboratory of Hawaiʻi Authority](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED146.html): Run a research and business park in Kona that pipes in deep and surface seawater for energy and ocean projects.
+- [BED150: Hawaiʻi Community Development Authority](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED150.html): Plan and redevelop districts picked by the Legislature, such as Kakaʻako and Kalaeloa, including their building rules, infrastructure and public facilities.
+- [BED160: Hawaiʻi Housing Finance and Development Corporation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED160.html): Get more affordable homes built, for sale and for rent, by lending to developers and buyers, and preserve the ones that already exist.
+- [BED170: Agribusiness Development and Research](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED170.html): Buy old plantation land and water systems and put them back to work for many kinds of farming.
+- [BED180: Spectator Events and Shows – Aloha Stadium](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED180.html): Give the public a place to see sports, concerts and other events. That now means replacing the old Aloha Stadium with a new one.
+- [BED185: Office of Community Culture, Arts and Innovation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED185.html): Support arts, culture and innovation projects that improve public spaces and bring communities together.
+- [BED190: State Foundation on Culture and Arts](https://grassrootinstitute.github.io/HawaiiBudgetWiki/BED190.html): Support the arts through grants, public art and the Hawaiʻi State Art Museum, and coordinate the King Kamehameha celebrations.
+
+## Commerce & Consumer Affairs
+
+- [CCA102: Cable Television](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA102.html): Grant and oversee cable TV franchises, keep public access channels available, and help spread internet service.
+- [CCA103: Consumer Advocate for Communications, Utilities and Transportation Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA103.html): Stand up for consumers when utilities and transportation companies ask regulators for new rates or services.
+- [CCA104: Financial Services Regulation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA104.html): License and examine state-chartered banks, lenders, mortgage companies and money transmitters, so customers’ money is safe.
+- [CCA105: Professional and Vocational Licensing](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA105.html): License people in regulated professions and trades, and support the boards that oversee them.
+- [CCA106: Insurance Regulatory Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA106.html): License and examine insurance companies and agents, and review their policies and rates, so coverage is fair and dependable.
+- [CCA107: Post-Secondary Education Authorization](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA107.html): Authorize colleges to operate in Hawaiʻi, handle complaints about them, and keep student records when one closes.
+- [CCA110: Office of Consumer Protection](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA110.html): Investigate unfair or misleading business practices, take violators to court, and teach consumers and businesses their rights.
+- [CCA111: Business Registration and Securities Regulation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA111.html): Register businesses and trade names, help new ones get started, and enforce the laws on securities and franchises.
+- [CCA112: Regulated Industries Complaints Office](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA112.html): Investigate complaints about licensed professionals, go after people working without a license, and help consumers hire wisely.
+- [CCA191: General Support](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA191.html): Run the Department of Commerce and Consumer Affairs, including its budget and technology, and hold hearings on complaints and appeals.
+- [CCA901: Public Utilities Commission](https://grassrootinstitute.github.io/HawaiiBudgetWiki/CCA901.html): Regulate utilities and some transportation companies, so service is safe and reliable and rates are fair to customers and companies alike.
+
+## Corrections & Rehabilitation
+
+- [PSD402: Hālawa Correctional Facility](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD402.html): Run Hālawa prison safely and humanely for inmates at several security levels, and prepare them to return to the community.
+- [PSD403: Kulani Correctional Facility](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD403.html): Run the minimum-security prison at Kulani on Hawaiʻi Island, and prepare inmates for release with work, schooling and job training.
+- [PSD404: Waiawa Correctional Facility](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD404.html): Run the minimum-security prison at Waiawa on Oʻahu, and prepare inmates for release with work, schooling and treatment programs.
+- [PSD405: Hawaiʻi Community Correctional Center](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD405.html): Run Hawaiʻi Island’s jail for people awaiting trial or serving sentences, and help them return to the community.
+- [PSD406: Maui Community Correctional Center](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD406.html): Run Maui’s jail for people awaiting trial or serving sentences, and help them return to the community.
+- [PSD407: Oʻahu Community Correctional Center](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD407.html): Run Oʻahu’s jail for people awaiting trial or serving sentences, and help them return to the community.
+- [PSD408: Kauaʻi Community Correctional Center](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD408.html): Run Kauaʻi’s jail for people awaiting trial or serving sentences, and help them return to the community.
+- [PSD409: Women’s Community Correctional Center](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD409.html): Run the women’s prison, which holds women awaiting trial or serving sentences, and prepare them to return to the community.
+- [PSD410: Intake Service Centers](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD410.html): Assess people when they enter jail, advise judges on bail, and supervise people released before trial.
+- [PSD420: Corrections Program Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD420.html): Run programs inside jails and prisons, including drug and sex offender treatment, classes, job training, law libraries and meals.
+- [PSD421: Health Care](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD421.html): Provide medical, dental and mental health care to people in jail and prison.
+- [PSD422: Hawaiʻi Correctional Industries](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD422.html): Give inmates work and job training that help them find jobs after release, while covering its own costs.
+- [PSD611: Adult Parole Determinations](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD611.html): Decide minimum prison terms, who is ready for parole, and when parole should be taken away.
+- [PSD612: Adult Parole Supervision and Counseling](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD612.html): Supervise people on parole, help them find jobs and support, and act when they break the rules.
+- [PSD613: Crime Victim Compensation Commission](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD613.html): Compensate victims of certain crimes, and collect restitution from inmates and parolees to pay their victims.
+- [PSD808: Non-State Facilities](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD808.html): House some Hawaiʻi inmates in a private prison in Arizona and the federal detention center in Honolulu, and enforce the contracts.
+- [PSD900: General Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/PSD900.html): Run the Department of Corrections and Rehabilitation, including its budget, hiring, staff training and internal investigations.
+
+## Defense
+
+- [DEF110: Administration Management and Support](https://grassrootinstitute.github.io/HawaiiBudgetWiki/DEF110.html): Run the state Department of Defense, including the budget, hiring and buildings behind the National Guard, emergency management and veterans services.
+- [DEF112: Services to Veterans](https://grassrootinstitute.github.io/HawaiiBudgetWiki/DEF112.html): Help veterans and their families get benefits and counseling, and run or support veterans cemeteries.
+- [DEF114: Hawaiʻi National Guard Youth Challenge Academy](https://grassrootinstitute.github.io/HawaiiBudgetWiki/DEF114.html): Give high school dropouts ages 16 to 18 a structured program to finish school and move on to work, college or the military.
+- [DEF116: Hawaiʻi Army and Air National Guard](https://grassrootinstitute.github.io/HawaiiBudgetWiki/DEF116.html): Keep the Hawaiʻi Army and Air National Guard trained and equipped for state emergencies and national missions.
+- [DEF118: Hawaiʻi Emergency Management Agency](https://grassrootinstitute.github.io/HawaiiBudgetWiki/DEF118.html): Prepare the state for disasters, run the warning sirens, and coordinate the response and recovery.
+
+## Education
+
+- [EDN100: School-Based Budgeting](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN100.html): Teach kindergarten through 12th grade in the regular public schools, and run those schools day to day.
+- [EDN150: Special Education and Student Support Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN150.html): Teach students with disabilities, and give students who need it therapy, nursing, mental health care and other support.
+- [EDN200: Instructional Support](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN200.html): Help schools teach better by setting academic standards, training educators, testing students and tracking results.
+- [EDN300: State Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN300.html): Run the school system’s central offices, including the Board of Education, the superintendent, budgeting, payroll and hiring.
+- [EDN400: School Support](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN400.html): Support the schools with meals, buses, technology, security, repairs and construction.
+- [EDN407: Public Libraries](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN407.html): Run the public library system, which offers books, internet access, classes and a place to gather in communities across the state.
+- [EDN450: School Facilities Authority](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN450.html): Plan and build new schools, preschool classrooms, and housing for teachers and other school workers.
+- [EDN500: School Community Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN500.html): Offer adult classes, such as English and high school equivalency, and after-school care for elementary students.
+- [EDN600: Charter Schools](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN600.html): Give families a choice beyond regular public schools through charter schools, which are public but can try new approaches.
+- [EDN612: Charter Schools Commission and Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN612.html): Decide which charter schools can open and stay open, and check on their academics, finances and management.
+- [EDN700: Early Learning](https://grassrootinstitute.github.io/HawaiiBudgetWiki/EDN700.html): Expand and improve early learning for children up to age 5, including public prekindergarten.
+
+## Hawaiian Home Lands
+
+- [HHL602: Planning and Development for Hawaiian Homesteads](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HHL602.html): Turn Hawaiian home lands into homesteads for Native Hawaiians who qualify, and earn income from the land to help pay for it.
+- [HHL625: Administration and Operating Support](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HHL625.html): Staff and run the Department of Hawaiian Home Lands, which manages the land and awards the homesteads.
+
+## Health
+
+- [HTH100: Communicable Disease and Public Health Nursing](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH100.html): Prevent and treat tuberculosis, sexually transmitted infections and Hansen’s disease, and provide public health nurses for communities and schools.
+- [HTH131: Disease Outbreak Control](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH131.html): Catch and stop disease outbreaks by tracking infections, investigating cases and promoting vaccines.
+- [HTH210: Hawaiʻi Health Systems Corporation – Corporate Office](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH210.html): Run the head office of the Hawaiʻi Health Systems Corporation, which oversees the state’s public hospitals.
+- [HTH211: Kahuku Hospital](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH211.html): Run Kahuku’s hospital, which gives Oʻahu’s North Shore emergency, hospital and nursing home care.
+- [HTH212: Hawaiʻi Health Systems Corporation – Regions](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH212.html): Run public hospitals on the neighbor islands, often the only ones nearby, along with nursing home care.
+- [HTH213: Aliʻi Community Care](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH213.html): Support assisted living and memory care on Maui through a nonprofit, Aliʻi Community Care.
+- [HTH215: Hawaiʻi Health Systems Corporation – Oʻahu Region](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH215.html): Provide nursing home care and adult day care on Oʻahu at Leahi Hospital and Maluhia, and oversee the state veterans home in Kapolei.
+- [HTH420: Adult Mental Health – Outpatient](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH420.html): Help adults with mental illness live in the community through treatment, case management, crisis help and housing.
+- [HTH430: Adult Mental Health – Inpatient](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH430.html): Treat people the courts send to the Hawaiʻi State Hospital for mental illness, and prepare them to return to the community.
+- [HTH440: Alcohol and Drug Abuse Division](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH440.html): Plan and support programs that prevent and treat alcohol and drug abuse, and certify the counselors.
+- [HTH460: Child and Adolescent Mental Health](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH460.html): Give intensive mental health care to children and teens with serious emotional or behavioral problems, and support their families.
+- [HTH495: Behavioral Health Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH495.html): Oversee and support the state’s programs for mental health, drug treatment and developmental disabilities.
+- [HTH501: Developmental Disabilities](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH501.html): Help people with intellectual or developmental disabilities, or brain injuries, live safely in the community.
+- [HTH520: Disability and Communications Access Board](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH520.html): See that people with disabilities have equal access to public buildings, services, communication and parking.
+- [HTH560: Family Health Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH560.html): Support the health of mothers, babies and children, including food through WIC, newborn screening and early help for developmental delays.
+- [HTH590: Chronic Disease Prevention and Health Promotion](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH590.html): Cut chronic diseases such as diabetes, cancer and asthma by discouraging tobacco and encouraging healthy eating and exercise.
+- [HTH595: Health Resources Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH595.html): Set direction for the state’s public health programs, such as emergency medical services, disease control and family health.
+- [HTH596: Office of Medical Cannabis Control and Regulation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH596.html): Regulate medical cannabis and hemp products, register patients, license dispensaries and teach the public about the risks.
+- [HTH610: Environmental Health Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH610.html): Protect the public from unsafe food, disease-carrying pests, radiation, noise and bad indoor air through inspections and testing.
+- [HTH710: State Laboratory Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH710.html): Run the state’s public health lab, which tests for infectious diseases, outbreaks, and chemical and biological threats.
+- [HTH720: Health Care Assurance](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH720.html): License and inspect health care facilities, including care homes and assisted living, and investigate complaints about them.
+- [HTH730: Emergency Medical Services and Injury Prevention System](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH730.html): Oversee and help pay for ambulances and emergency medical care statewide, and help prevent injuries such as crashes, falls and drownings.
+- [HTH760: Health Status Monitoring](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH760.html): Keep the state’s birth, death and marriage records, issue certified copies, and track the population’s health.
+- [HTH840: Environmental Management](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH840.html): Protect the air, water and land from pollution through permits and inspections, and lend money to build drinking water and sewer systems.
+- [HTH849: Environmental Health Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH849.html): Lead the state’s environmental health programs, and respond to hazardous spills and contamination.
+- [HTH904: Executive Office on Aging](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH904.html): Help older adults stay healthy and independent by planning and overseeing services at home and support for family caregivers.
+- [HTH905: Developmental Disabilities Council](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH905.html): Speak up for people with developmental disabilities and their families, and push for services that help them live and work in the community.
+- [HTH906: State Health Planning and Development Agency](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH906.html): Plan the state’s health care system, and decide whether hospitals and other providers may add facilities or services.
+- [HTH907: General Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH907.html): Run the Department of Health, including its policy, budget and neighbor island offices, and help health workers pay off student loans.
+- [HTH908: Office of Language Access](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HTH908.html): Make sure people who speak little or no English can use state services, by training agencies and checking that they follow the law.
+
+## Human Resources Development
+
+- [HRD102: Workforce Attraction, Selection, Classification and Effectiveness](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HRD102.html): Recruit state workers, set their job classes and pay, and manage their training, benefits, labor relations and injury claims.
+- [HRD191: Supporting Services – Human Resources Development](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HRD191.html): Run the Department of Human Resources Development, and advise the governor on personnel policy.
+
+## Human Services
+
+- [HMS202: Aged, Blind and Disabled Payments](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS202.html): Give cash for basic needs to older, blind or permanently disabled people who don’t get Social Security or are waiting for federal aid.
+- [HMS204: General Assistance Payments](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS204.html): Give cash for basic needs to temporarily disabled people who don’t get Social Security or are waiting for federal aid.
+- [HMS206: Federal Assistance Payments](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS206.html): Help low-income households pay energy bills and avoid or undo a shutoff.
+- [HMS211: Cash Support for Families](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS211.html): Give cash for basic needs to families with children until they can support themselves.
+- [HMS220: Rental Housing Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS220.html): Provide public rental housing that low-income families can afford.
+- [HMS222: Rental Assistance Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS222.html): Help low-income families rent private homes by paying part of the rent.
+- [HMS224: Homeless Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS224.html): Help homeless people through outreach, shelter and services, so they can move into lasting homes.
+- [HMS229: Hawaiʻi Public Housing Authority Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS229.html): Lead and staff the Hawaiʻi Public Housing Authority, which runs public housing and rent assistance.
+- [HMS234: State-Funded SNAP Payments](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS234.html): Pay the share of food stamps, known as SNAP, that the state must cover starting in October 2027.
+- [HMS236: Case Management for Self-Sufficiency](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS236.html): Decide who qualifies for cash aid and food stamps, and help the people who get them find and keep jobs.
+- [HMS237: SNAP Employment and Training Program Participation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS237.html): Help people who get food stamps find better jobs through training, classes and job search help.
+- [HMS238: Disability Determination](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS238.html): Decide whether Hawaiʻi residents who apply for Social Security disability benefits are medically eligible.
+- [HMS301: Child Protective Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS301.html): Protect children from abuse and neglect by investigating reports, helping families, and finding safe homes when children can’t stay.
+- [HMS302: General Support for Child Care](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS302.html): Set and enforce safety standards for child care, and help low-income working families find and pay for it.
+- [HMS303: Child Protective Services Payments](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS303.html): Pay for the care of children who can’t live safely at home, including foster care, adoption and guardianship.
+- [HMS305: Cash Support for Child Care](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS305.html): Help low-income parents pay for child care so they can work or go to school.
+- [HMS401: Health Care Payments](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS401.html): Pay for health care and long-term care for low-income and disabled people through Medicaid, called QUEST in Hawaiʻi.
+- [HMS501: In-Community Youth Programs](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS501.html): Support community programs that keep at-risk youth out of trouble and help young offenders turn around.
+- [HMS503: Kawailoa Youth and Family Wellness Center](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS503.html): Hold and rehabilitate youth sent to the state’s only juvenile correctional facility, and offer shelter and training to other young people there.
+- [HMS555: Office of Wellness and Resilience](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS555.html): Teach state workers to respond to trauma, and plan for residents’ mental health, including after disasters.
+- [HMS601: Adult Protective and Community Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS601.html): Protect vulnerable adults from abuse, neglect and financial exploitation by investigating reports and getting them help.
+- [HMS605: Community-Based Residential Care and Medicaid Facility Support](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS605.html): Help low-income people who are older, blind or disabled pay for care homes, so fewer have to move into institutions too soon.
+- [HMS777: Statewide Office on Homelessness and Housing Solutions](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS777.html): Find and test new ways to prevent and end homelessness, such as kauhale villages, and coordinate the agencies involved.
+- [HMS802: Vocational Rehabilitation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS802.html): Help people with disabilities train for, find and keep jobs.
+- [HMS888: Commission on the Status of Women](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS888.html): Study the problems women and girls face, and press lawmakers and agencies for policies that advance equality.
+- [HMS901: General Support for Social Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS901.html): Support child and adult protective services with training, contracts, grants and computer systems.
+- [HMS902: General Support for Health Care Payments](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS902.html): Run the state’s Medicaid program by setting policy, managing health plan contracts and signing up providers.
+- [HMS903: Gen Support for Self-Sufficiency Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS903.html): Manage the programs for cash aid, food stamps, job help, child care and homelessness, and recover money paid by mistake.
+- [HMS904: General Administration – DHS](https://grassrootinstitute.github.io/HawaiiBudgetWiki/HMS904.html): Run the Department of Human Services, including its policy, budget, hiring and technology.
+
+## Labor & Industrial Relations
+
+- [LBR111: Workforce Development](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR111.html): Connect job seekers with employers through job placement, training and apprenticeships.
+- [LBR135: Workforce Development Council](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR135.html): Set the strategy for the state’s job training system, and oversee its federal workforce programs.
+- [LBR143: Hawaiʻi Occupational Safety and Health Program](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR143.html): Keep workers safe by inspecting workplaces, investigating deaths and complaints, and checking boilers, elevators and amusement rides.
+- [LBR152: Wage Standards Program](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR152.html): Enforce the laws on minimum wage, overtime, unpaid wages, child labor and family leave, and help employers follow them.
+- [LBR153: Hawaiʻi Civil Rights Commission](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR153.html): Investigate and rule on complaints of illegal discrimination in jobs, housing, public places and state-funded services.
+- [LBR161: Hawaiʻi Labor Relations Board](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR161.html): Settle disputes between unions, workers and employers, and hear appeals of workplace safety citations.
+- [LBR171: Unemployment Insurance Program](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR171.html): Pay benefits to people who lose their jobs, and collect the employer contributions that fund them.
+- [LBR183: Disability Compensation Program](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR183.html): Oversee workers’ compensation and disability coverage, so people who are hurt or too sick to work get paid.
+- [LBR812: Labor and Industrial Relations Appeals Board](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR812.html): Hear appeals of state decisions on workers’ compensation, and on boiler and elevator safety.
+- [LBR901: Research and Statistics](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR901.html): Collect and publish information on jobs and the labor market for policymakers, training programs and job seekers.
+- [LBR902: General Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR902.html): Run the Department of Labor and Industrial Relations, and set up a retirement savings program for private-sector workers.
+- [LBR903: Office of Community Services](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LBR903.html): Fund and coordinate services that help low-income people, immigrants and refugees support themselves.
+
+## Land & Natural Resources
+
+- [LNR101: Public Lands Management](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR101.html): Manage state-owned land, including its leases and permits, and protect conservation land, beaches and shores.
+- [LNR102: Legacy Land Conservation Program](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR102.html): Give grants to agencies, counties and nonprofits to buy land worth protecting, such as watersheds, coasts, farmland and cultural sites.
+- [LNR103: Climate Change Mitigation and Adaptation Commission](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR103.html): Plan how the state can slow climate change and adapt to it, and help farmers improve their soil.
+- [LNR111: Conveyances and Recordings](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR111.html): Record deeds and other land documents, so there’s a reliable public record of who owns what.
+- [LNR141: Water and Land Development](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR141.html): Develop water supplies for state projects, do engineering work for state agencies and manage geothermal resources.
+- [LNR172: Forestry – Resource Management and Development](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR172.html): Manage state forests, including replanting, timber sales and removing dangerous trees, and encourage businesses based on forest products.
+- [LNR401: Ecosystem Protection, Restoration and Fisheries Management](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR401.html): Protect and restore fish, coral reefs, streams and other aquatic life, and manage fishing so it lasts.
+- [LNR402: Native Resources and Fire Protection Program](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR402.html): Protect native plants and animals by restoring habitat, controlling invasive species and fighting wildfires.
+- [LNR404: Water Resources](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR404.html): Protect Hawaiʻi’s streams and groundwater, and set the rules for who can use the water and how.
+- [LNR405: Conservation and Resources Enforcement](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR405.html): Patrol land and sea to enforce the laws that protect natural, cultural and historic resources.
+- [LNR407: Natural Area Reserves and Watershed Management](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR407.html): Protect forested watersheds and nature reserves from invasive plants and animals, and support local watershed partnerships.
+- [LNR801: Ocean-Based Recreation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR801.html): Run the state’s small boat harbors and launch ramps, register boats, and regulate recreation on the water.
+- [LNR802: Historic Preservation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR802.html): Protect historic and cultural places by reviewing construction projects, keeping inventories and looking after burial sites.
+- [LNR804: Forest and Outdoor Recreation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR804.html): Maintain trails, campgrounds and hunting areas, and manage game animals.
+- [LNR806: Parks Administration and Operations](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR806.html): Run and maintain the state parks for visitors, while protecting their natural and cultural sites.
+- [LNR810: Prevention of Natural Disasters](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR810.html): Protect people and property from floods and dam failures through planning, dam safety rules and federal flood insurance.
+- [LNR906: LNR – Natural and Physical Environment](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR906.html): Run the Department of Land and Natural Resources, including its policy, budget and auditing.
+- [LNR907: ʻAha Moku Advisory Committee](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR907.html): Advise the state on caring for natural and cultural resources, drawing on Native Hawaiian knowledge from each district.
+- [LNR908: Kahoʻolawe Island Reserve Commission](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR908.html): Restore Kahoʻolawe and its waters, protect its cultural sites, and make visits safe from leftover explosives.
+- [LNR909: Mauna Kea Stewardship and Oversight Authority](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LNR909.html): Manage the summit lands of Mauna Kea, including access, research, education and protection of the site.
+
+## Law Enforcement
+
+- [LAW502: Narcotics Enforcement Division](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LAW502.html): Enforce the laws on controlled drugs and regulated chemicals.
+- [LAW503: Sheriff](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LAW503.html): Protect courts, state property and officials, police the Honolulu airport and the harbors, move people in custody and serve warrants.
+- [LAW504: Criminal Investigation Division](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LAW504.html): Investigate possible violations of state law, including misconduct by public employees and government agencies.
+- [LAW505: Law Enforcement Training Division](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LAW505.html): Train the Department of Law Enforcement’s officers, and make sure they’re qualified before they go to work.
+- [LAW822: Office of the State Fire Marshal](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LAW822.html): Lead fire prevention statewide, including the state fire code, building inspections, help with fire investigations and wildfire preparedness.
+- [LAW900: General Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LAW900.html): Run the Department of Law Enforcement, including its budget, purchasing, hiring and internal investigations.
+- [LAW901: Office of Homeland Security](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LAW901.html): Prepare the state for homeland security threats by planning, sharing intelligence and coordinating agencies.
+
+## Lieutenant Governor
+
+- [LTG100: Office of the Lieutenant Governor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/LTG100.html): Fill in when the governor is away, and handle legal name changes, certified documents, and publication of state rules and laws.
+
+## Office of the Governor
+
+- [GOV100: Office of the Governor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/GOV100.html): Lead the executive branch by setting policy, coordinating state departments and speaking for the administration.
+
+## Taxation
+
+- [TAX100: Compliance](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TAX100.html): Make sure people and businesses pay the taxes they owe by auditing their returns and records.
+- [TAX103: Tax Collection Services Office](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TAX103.html): Collect overdue taxes and track down returns that were never filed.
+- [TAX105: Tax Services and Processing](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TAX105.html): Process tax returns and other tax documents, and answer taxpayers’ questions.
+- [TAX107: Supporting Services – Revenue Collection](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TAX107.html): Run the Department of Taxation, and give policymakers data and guidance on taxes.
+
+## Transportation
+
+- [TRN102: Daniel K. Inouye International Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN102.html): Run Daniel K. Inouye International Airport in Honolulu, including its airfield, terminals, security and fire crews.
+- [TRN104: General Aviation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN104.html): Run two Oʻahu airfields for small private planes, Kawaihāpai and Kalaeloa, so they stay clear of airline traffic in Honolulu.
+- [TRN111: Hilo International Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN111.html): Run Hilo International Airport, including its airfield, terminal, security and fire crew.
+- [TRN114: Ellison Onizuka Kona International Airport at Keāhole](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN114.html): Run Kona’s international airport at Keāhole, including its airfield, terminals, security and fire crew.
+- [TRN116: Waimea-Kohala Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN116.html): Maintain and run Waimea-Kohala Airport, a small airport on Hawaiʻi Island.
+- [TRN118: Upolu Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN118.html): Keep up Upolu Airport on Hawaiʻi Island, with maintenance done by the Kona airport’s crew.
+- [TRN131: Kahului Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN131.html): Run Kahului Airport on Maui, including its airfield, terminal, security and fire crew.
+- [TRN133: Hāna Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN133.html): Maintain and run Hāna Airport in East Maui.
+- [TRN135: Kapalua Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN135.html): Maintain and run Kapalua Airport in West Maui, including its fire crew.
+- [TRN141: Molokaʻi Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN141.html): Run Molokaʻi Airport, including its airfield, terminal, security and fire crew.
+- [TRN143: Kalaupapa Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN143.html): Maintain and run the airport at Kalaupapa on Molokaʻi.
+- [TRN151: Lānaʻi Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN151.html): Run Lānaʻi Airport, including its airfield, terminal and fire crew.
+- [TRN161: Līhuʻe Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN161.html): Run Līhuʻe Airport on Kauaʻi, including its airfield, terminal, security and fire crew.
+- [TRN163: Port Allen Airport](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN163.html): Maintain Port Allen Airport on Kauaʻi and the buildings its tenants use.
+- [TRN195: Airports Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN195.html): Run the central office for the state’s airports, including planning, leases, budgets and payments on airport debt.
+- [TRN301: Honolulu Harbor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN301.html): Run Honolulu Harbor so people and cargo move safely, including assigning dock space and collecting fees.
+- [TRN303: Kalaeloa Barbers Point Harbor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN303.html): Run Kalaeloa Barbers Point Harbor on Oʻahu so cargo moves safely, including assigning dock space and collecting fees.
+- [TRN311: Hilo Harbor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN311.html): Run Hilo Harbor so people and cargo move safely, including assigning dock space and collecting fees.
+- [TRN313: Kawaihae Harbor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN313.html): Run Kawaihae Harbor on Hawaiʻi Island so people and cargo move safely, including assigning dock space and collecting fees.
+- [TRN331: Kahului Harbor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN331.html): Run Kahului Harbor on Maui so people and cargo move safely, including assigning dock space and collecting fees.
+- [TRN333: Hāna Harbor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN333.html): Keep a pier at Hāna for emergencies, in case a disaster closes the road. It can’t handle commercial cargo now.
+- [TRN341: Kaunakakai Harbor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN341.html): Run Kaunakakai Harbor on Molokaʻi so people and cargo move safely, including assigning dock space and collecting fees.
+- [TRN351: Kaumalapau Harbor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN351.html): Keep Kaumalapau Harbor on Lānaʻi in good repair, so cargo can move safely.
+- [TRN361: Nāwiliwili Harbor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN361.html): Run Nāwiliwili Harbor on Kauaʻi so people and cargo move safely, including assigning dock space and collecting fees.
+- [TRN363: Port Allen Harbor](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN363.html): Run Port Allen Harbor on Kauaʻi so people and cargo move safely, including assigning dock space and collecting fees.
+- [TRN395: Harbors Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN395.html): Run the central office for the state’s commercial harbors, including planning, engineering, property and payments on harbor debt.
+- [TRN501: Oʻahu Highways](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN501.html): Design, build and maintain state highways on Oʻahu.
+- [TRN511: Hawaiʻi Highways](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN511.html): Design, build and maintain state highways on Hawaiʻi Island.
+- [TRN531: Maui Highways](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN531.html): Design, build and maintain state highways on Maui, Molokaʻi and Lānaʻi.
+- [TRN561: Kauaʻi Highways](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN561.html): Design, build and maintain state highways on Kauaʻi.
+- [TRN595: Highways Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN595.html): Run the central office that plans and oversees state highway work on every island, and make the payments on highway debt.
+- [TRN597: Highways Safety](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN597.html): Make roads safer through the state’s highway safety plan, vehicle inspections, and rules for trucks, buses and commercial drivers.
+- [TRN695: Aloha Tower Development Corporation](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN695.html): Manage and redevelop the Aloha Tower area on Honolulu’s waterfront.
+- [TRN995: General Administration](https://grassrootinstitute.github.io/HawaiiBudgetWiki/TRN995.html): Run the Department of Transportation, including planning, budget, hiring and contracts.
+
+## University of Hawaii
+
+- [UOH100: University of Hawaiʻi, Mānoa](https://grassrootinstitute.github.io/HawaiiBudgetWiki/UOH100.html): Run the state’s main research university, which offers undergraduate, graduate and professional degrees and does research for Hawaiʻi and beyond.
+- [UOH110: University of Hawaiʻi, John A. Burns School of Medicine](https://grassrootinstitute.github.io/HawaiiBudgetWiki/UOH110.html): Train doctors and other health professionals, and do medical research.
+- [UOH115: University of Hawaiʻi, Cancer Center](https://grassrootinstitute.github.io/HawaiiBudgetWiki/UOH115.html): Study cancer and how to prevent and treat it, with a focus on the people of Hawaiʻi and the Pacific.
+- [UOH210: University of Hawaiʻi, Hilo](https://grassrootinstitute.github.io/HawaiiBudgetWiki/UOH210.html): Run the university’s Hilo campus, which offers degrees in fields from agriculture and nursing to pharmacy and Hawaiian language.
+- [UOH220: Small Business Development](https://grassrootinstitute.github.io/HawaiiBudgetWiki/UOH220.html): Help small businesses start and grow with one-on-one advice, workshops and research.
+- [UOH700: University of Hawaiʻi, West Oʻahu](https://grassrootinstitute.github.io/HawaiiBudgetWiki/UOH700.html): Run the university’s West Oʻahu campus, which offers bachelor’s degrees and certificates.
+- [UOH800: University of Hawaiʻi, Community Colleges](https://grassrootinstitute.github.io/HawaiiBudgetWiki/UOH800.html): Run the community colleges, which offer two-year degrees, job training and classes that transfer to a four-year university.
+- [UOH881: Aquaria](https://grassrootinstitute.github.io/HawaiiBudgetWiki/UOH881.html): Run the Waikīkī Aquarium, which shows and teaches about sea life and supports research.
+- [UOH900: University of Hawaiʻi, Systemwide Support](https://grassrootinstitute.github.io/HawaiiBudgetWiki/UOH900.html): Run the university system’s central offices, including policy, budget, technology and legal services for all 10 campuses.
