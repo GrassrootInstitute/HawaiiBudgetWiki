@@ -1,0 +1,272 @@
+What each of the 270 programs is supposed to do. A program's page is https://grassrootinstitute.github.io/HawaiiBudgetWiki/ plus its code and .html.
+
+AGR101: Lend money to farmers, ranchers, fish farmers and food makers who can’t get private loans, and back some private loans so lenders will make them.
+AGR122: Keep harmful insects, weeds and plant diseases out of Hawaiʻi by inspecting what arrives by air and sea, and control the ones that get in.
+AGR131: Keep rabies out of Hawaiʻi by checking dogs and cats when they arrive and quarantining the ones that haven’t met the rules.
+AGR132: Keep livestock and poultry free of serious diseases by watching for outbreaks, running lab tests and controlling how animals are moved.
+AGR141: Supply farmers with irrigation water, farmland, and shared places to process produce and livestock.
+AGR151: Inspect and grade farm products, license produce dealers, and keep dairies stable by setting milk quotas and the price farmers get for their milk.
+AGR153: Help fish farms and other aquaculture businesses start and grow with advice on permits, disease and marketing.
+AGR171: Help farmers and ranchers earn more by promoting local products, finding new markets and collecting farm data.
+AGR192: Run the Department of Agriculture and Biosecurity, including its policy, planning, budget and hiring.
+AGR812: Check that gas pumps, store scales, taxi meters and price tags are accurate, so neither buyers nor sellers get shortchanged.
+AGR846: Limit the harm pesticides can do to people and nature by licensing the products, and by testing and certifying people who sell or use the restricted ones.
+AGS101: Build, run and improve the accounting systems that state agencies use.
+AGS102: Check the state’s bills and payrolls before the money goes out, so each payment is legal, correct and on time.
+AGS103: Keep the state’s official books and publish its yearly financial report.
+AGS104: Audit state departments and their contracts, and help departments fix weak spots in how they manage money and work.
+AGS105: Protect the public’s right to see government records and attend public meetings, by settling disputes and teaching agencies the rules.
+AGS111: Save the state’s historic records, open them to the public, and help agencies manage the records they still use.
+AGS131: Run the computer, data and phone systems that state agencies share, and oversee the executive branch’s technology projects.
+AGS203: Protect the state from big losses by managing its insurance and claims, and by finding ways to prevent accidents and damage.
+AGS211: Survey and map government land, and check land maps before they become official records.
+AGS221: Plan, design and build state buildings and other public facilities, and manage state office space.
+AGS223: Find, lease and manage private office space for state departments.
+AGS231: Clean and manage state buildings for the people who work in and visit them.
+AGS232: Take care of the grounds around state buildings, including landscaping, tree trimming and trash pickup.
+AGS233: Repair and maintain state buildings, including libraries, health centers and civic centers.
+AGS234: Care for state-owned cemeteries and keep the records of who is buried there.
+AGS240: Set the rules for how state and county agencies buy things, so bidding is open and taxpayers get good value.
+AGS244: Get surplus state and federal property to agencies, nonprofits and others who can still use it, so less is thrown out.
+AGS251: Provide and maintain a shared pool of vehicles for state workers to use on official business.
+AGS252: Manage parking at state facilities, including assigning stalls, collecting fees, enforcing the rules and maintaining the lots.
+AGS807: Repair and maintain public schools on Hawaiʻi Island, Maui, Molokaʻi, Lānaʻi and Kauaʻi.
+AGS820: Bring fast, affordable internet to more of Hawaiʻi by finding the gaps and coordinating public and private projects.
+AGS871: Show the public who funds political campaigns and how the money is spent, investigate violations, and run public campaign funding.
+AGS879: Run state elections, help the counties run theirs, and encourage people to register and vote.
+AGS891: Collect a monthly 911 fee from cellphone and internet phone companies, and use it to pay for equipment at 911 call centers.
+AGS892: Adopt and update the building codes used across the state.
+AGS901: Run the Department of Accounting and General Services, including its policy, budget and hiring.
+ATG100: Serve as the state government’s lawyers by giving legal advice, representing it in court, and investigating crimes and other violations.
+ATG103: Watch over Hawaiʻi’s jails and prisons by visiting them, investigating complaints, helping set limits on crowding and pushing for rehabilitation.
+ATG105: Set statewide training and conduct standards for law enforcement officers, and certify the ones who meet them.
+ATG231: Keep the state’s criminal records, fingerprint files and sex offender registry, and run background checks.
+ATG500: Get parents to pay the child support they owe by finding them, enforcing court orders and sending the money to families.
+BED100: Help local businesses start, grow and export, through loans, grants, tax breaks and trade promotion.
+BED105: Grow Hawaiʻi’s film, media, music, design and fashion industries through incentives, facilities and training.
+BED107: Run Hawaiʻi’s foreign trade zone, which offers warehouses, offices and other space to companies that import and export.
+BED113: Market Hawaiʻi to visitors, attract conventions and events, and manage tourism’s effects on residents and the islands.
+BED120: Push the state toward energy efficiency, renewable power and cleaner transportation through research, policy advice and help with projects.
+BED130: Study and forecast Hawaiʻi’s economy, and publish data on business, jobs, tourism and population.
+BED138: Lend to households, small businesses and nonprofits that have trouble getting a bank loan, first for clean energy and now for other needs too.
+BED142: Run the Department of Business, Economic Development and Tourism, check how new rules would affect small businesses, and work with the military on community issues.
+BED143: Help technology and manufacturing companies start and grow with work space, training and matching grants.
+BED144: Guide planning for land and coastal areas statewide, and rule on requests to change how large pieces of land may be used.
+BED146: Run a research and business park in Kona that pipes in deep and surface seawater for energy and ocean projects.
+BED150: Plan and redevelop districts picked by the Legislature, such as Kakaʻako and Kalaeloa, including their building rules, infrastructure and public facilities.
+BED160: Get more affordable homes built, for sale and for rent, by lending to developers and buyers, and preserve the ones that already exist.
+BED170: Buy old plantation land and water systems and put them back to work for many kinds of farming.
+BED180: Give the public a place to see sports, concerts and other events. That now means replacing the old Aloha Stadium with a new one.
+BED185: Support arts, culture and innovation projects that improve public spaces and bring communities together.
+BED190: Support the arts through grants, public art and the Hawaiʻi State Art Museum, and coordinate the King Kamehameha celebrations.
+BUF101: Put together the governor’s budget, keep track of the state’s finances, and pass rail tax money on to Honolulu.
+BUF103: Cover vacation payouts to state workers from one central account, including workers at the schools and the university.
+BUF115: Manage the state’s cash, investments and borrowing, and return unclaimed money and property to its owners.
+BUF141: Run the pension system for state and county workers, including investing its money and paying benefits.
+BUF143: Run the health and life insurance plans for state and county workers, retirees and their families.
+BUF151: Defend people who can’t afford a lawyer in criminal, family, parole and mental commitment cases.
+BUF721: Make the payments on money the state has borrowed, other than for public schools and the University of Hawaiʻi.
+BUF725: Make the payments on money the state borrowed to build and fix public schools.
+BUF728: Make the payments on money the state borrowed for construction at the University of Hawaiʻi.
+BUF741: Pay the employer’s share of pensions, Social Security and Medicare for state workers outside the schools and the university.
+BUF745: Pay the employer’s share of pensions, Social Security and Medicare for public school workers.
+BUF748: Pay the employer’s share of pensions, Social Security and Medicare for University of Hawaiʻi workers.
+BUF761: Pay the employer’s share of health insurance for state workers outside the schools and the university, and for their families.
+BUF762: Pay for retired state workers’ health insurance and set money aside for those who will retire, in a yearly amount an actuary sets.
+BUF765: Pay the employer’s share of health insurance for public and charter school workers and their families.
+BUF768: Pay the employer’s share of health insurance for University of Hawaiʻi workers and their families.
+CCA102: Grant and oversee cable TV franchises, keep public access channels available, and help spread internet service.
+CCA103: Stand up for consumers when utilities and transportation companies ask regulators for new rates or services.
+CCA104: License and examine state-chartered banks, lenders, mortgage companies and money transmitters, so customers’ money is safe.
+CCA105: License people in regulated professions and trades, and support the boards that oversee them.
+CCA106: License and examine insurance companies and agents, and review their policies and rates, so coverage is fair and dependable.
+CCA107: Authorize colleges to operate in Hawaiʻi, handle complaints about them, and keep student records when one closes.
+CCA110: Investigate unfair or misleading business practices, take violators to court, and teach consumers and businesses their rights.
+CCA111: Register businesses and trade names, help new ones get started, and enforce the laws on securities and franchises.
+CCA112: Investigate complaints about licensed professionals, go after people working without a license, and help consumers hire wisely.
+CCA191: Run the Department of Commerce and Consumer Affairs, including its budget and technology, and hold hearings on complaints and appeals.
+CCA901: Regulate utilities and some transportation companies, so service is safe and reliable and rates are fair to customers and companies alike.
+DEF110: Run the state Department of Defense, including the budget, hiring and buildings behind the National Guard, emergency management and veterans services.
+DEF112: Help veterans and their families get benefits and counseling, and run or support veterans cemeteries.
+DEF114: Give high school dropouts ages 16 to 18 a structured program to finish school and move on to work, college or the military.
+DEF116: Keep the Hawaiʻi Army and Air National Guard trained and equipped for state emergencies and national missions.
+DEF118: Prepare the state for disasters, run the warning sirens, and coordinate the response and recovery.
+EDN100: Teach kindergarten through 12th grade in the regular public schools, and run those schools day to day.
+EDN150: Teach students with disabilities, and give students who need it therapy, nursing, mental health care and other support.
+EDN200: Help schools teach better by setting academic standards, training educators, testing students and tracking results.
+EDN300: Run the school system’s central offices, including the Board of Education, the superintendent, budgeting, payroll and hiring.
+EDN400: Support the schools with meals, buses, technology, security, repairs and construction.
+EDN407: Run the public library system, which offers books, internet access, classes and a place to gather in communities across the state.
+EDN450: Plan and build new schools, preschool classrooms, and housing for teachers and other school workers.
+EDN500: Offer adult classes, such as English and high school equivalency, and after-school care for elementary students.
+EDN600: Give families a choice beyond regular public schools through charter schools, which are public but can try new approaches.
+EDN612: Decide which charter schools can open and stay open, and check on their academics, finances and management.
+EDN700: Expand and improve early learning for children up to age 5, including public prekindergarten.
+GOV100: Lead the executive branch by setting policy, coordinating state departments and speaking for the administration.
+HHL602: Turn Hawaiian home lands into homesteads for Native Hawaiians who qualify, and earn income from the land to help pay for it.
+HHL625: Staff and run the Department of Hawaiian Home Lands, which manages the land and awards the homesteads.
+HMS202: Give cash for basic needs to older, blind or permanently disabled people who don’t get Social Security or are waiting for federal aid.
+HMS204: Give cash for basic needs to temporarily disabled people who don’t get Social Security or are waiting for federal aid.
+HMS206: Help low-income households pay energy bills and avoid or undo a shutoff.
+HMS211: Give cash for basic needs to families with children until they can support themselves.
+HMS220: Provide public rental housing that low-income families can afford.
+HMS222: Help low-income families rent private homes by paying part of the rent.
+HMS224: Help homeless people through outreach, shelter and services, so they can move into lasting homes.
+HMS229: Lead and staff the Hawaiʻi Public Housing Authority, which runs public housing and rent assistance.
+HMS234: Pay the share of food stamps, known as SNAP, that the state must cover starting in October 2027.
+HMS236: Decide who qualifies for cash aid and food stamps, and help the people who get them find and keep jobs.
+HMS237: Help people who get food stamps find better jobs through training, classes and job search help.
+HMS238: Decide whether Hawaiʻi residents who apply for Social Security disability benefits are medically eligible.
+HMS301: Protect children from abuse and neglect by investigating reports, helping families, and finding safe homes when children can’t stay.
+HMS302: Set and enforce safety standards for child care, and help low-income working families find and pay for it.
+HMS303: Pay for the care of children who can’t live safely at home, including foster care, adoption and guardianship.
+HMS305: Help low-income parents pay for child care so they can work or go to school.
+HMS401: Pay for health care and long-term care for low-income and disabled people through Medicaid, called QUEST in Hawaiʻi.
+HMS501: Support community programs that keep at-risk youth out of trouble and help young offenders turn around.
+HMS503: Hold and rehabilitate youth sent to the state’s only juvenile correctional facility, and offer shelter and training to other young people there.
+HMS555: Teach state workers to respond to trauma, and plan for residents’ mental health, including after disasters.
+HMS601: Protect vulnerable adults from abuse, neglect and financial exploitation by investigating reports and getting them help.
+HMS605: Help low-income people who are older, blind or disabled pay for care homes, so fewer have to move into institutions too soon.
+HMS777: Find and test new ways to prevent and end homelessness, such as kauhale villages, and coordinate the agencies involved.
+HMS802: Help people with disabilities train for, find and keep jobs.
+HMS888: Study the problems women and girls face, and press lawmakers and agencies for policies that advance equality.
+HMS901: Support child and adult protective services with training, contracts, grants and computer systems.
+HMS902: Run the state’s Medicaid program by setting policy, managing health plan contracts and signing up providers.
+HMS903: Manage the programs for cash aid, food stamps, job help, child care and homelessness, and recover money paid by mistake.
+HMS904: Run the Department of Human Services, including its policy, budget, hiring and technology.
+HRD102: Recruit state workers, set their job classes and pay, and manage their training, benefits, labor relations and injury claims.
+HRD191: Run the Department of Human Resources Development, and advise the governor on personnel policy.
+HTH100: Prevent and treat tuberculosis, sexually transmitted infections and Hansen’s disease, and provide public health nurses for communities and schools.
+HTH131: Catch and stop disease outbreaks by tracking infections, investigating cases and promoting vaccines.
+HTH210: Run the head office of the Hawaiʻi Health Systems Corporation, which oversees the state’s public hospitals.
+HTH211: Run Kahuku’s hospital, which gives Oʻahu’s North Shore emergency, hospital and nursing home care.
+HTH212: Run public hospitals on the neighbor islands, often the only ones nearby, along with nursing home care.
+HTH213: Support assisted living and memory care on Maui through a nonprofit, Aliʻi Community Care.
+HTH215: Provide nursing home care and adult day care on Oʻahu at Leahi Hospital and Maluhia, and oversee the state veterans home in Kapolei.
+HTH420: Help adults with mental illness live in the community through treatment, case management, crisis help and housing.
+HTH430: Treat people the courts send to the Hawaiʻi State Hospital for mental illness, and prepare them to return to the community.
+HTH440: Plan and support programs that prevent and treat alcohol and drug abuse, and certify the counselors.
+HTH460: Give intensive mental health care to children and teens with serious emotional or behavioral problems, and support their families.
+HTH495: Oversee and support the state’s programs for mental health, drug treatment and developmental disabilities.
+HTH501: Help people with intellectual or developmental disabilities, or brain injuries, live safely in the community.
+HTH520: See that people with disabilities have equal access to public buildings, services, communication and parking.
+HTH560: Support the health of mothers, babies and children, including food through WIC, newborn screening and early help for developmental delays.
+HTH590: Cut chronic diseases such as diabetes, cancer and asthma by discouraging tobacco and encouraging healthy eating and exercise.
+HTH595: Set direction for the state’s public health programs, such as emergency medical services, disease control and family health.
+HTH596: Regulate medical cannabis and hemp products, register patients, license dispensaries and teach the public about the risks.
+HTH610: Protect the public from unsafe food, disease-carrying pests, radiation, noise and bad indoor air through inspections and testing.
+HTH710: Run the state’s public health lab, which tests for infectious diseases, outbreaks, and chemical and biological threats.
+HTH720: License and inspect health care facilities, including care homes and assisted living, and investigate complaints about them.
+HTH730: Oversee and help pay for ambulances and emergency medical care statewide, and help prevent injuries such as crashes, falls and drownings.
+HTH760: Keep the state’s birth, death and marriage records, issue certified copies, and track the population’s health.
+HTH840: Protect the air, water and land from pollution through permits and inspections, and lend money to build drinking water and sewer systems.
+HTH849: Lead the state’s environmental health programs, and respond to hazardous spills and contamination.
+HTH904: Help older adults stay healthy and independent by planning and overseeing services at home and support for family caregivers.
+HTH905: Speak up for people with developmental disabilities and their families, and push for services that help them live and work in the community.
+HTH906: Plan the state’s health care system, and decide whether hospitals and other providers may add facilities or services.
+HTH907: Run the Department of Health, including its policy, budget and neighbor island offices, and help health workers pay off student loans.
+HTH908: Make sure people who speak little or no English can use state services, by training agencies and checking that they follow the law.
+LAW502: Enforce the laws on controlled drugs and regulated chemicals.
+LAW503: Protect courts, state property and officials, police the Honolulu airport and the harbors, move people in custody and serve warrants.
+LAW504: Investigate possible violations of state law, including misconduct by public employees and government agencies.
+LAW505: Train the Department of Law Enforcement’s officers, and make sure they’re qualified before they go to work.
+LAW822: Lead fire prevention statewide, including the state fire code, building inspections, help with fire investigations and wildfire preparedness.
+LAW900: Run the Department of Law Enforcement, including its budget, purchasing, hiring and internal investigations.
+LAW901: Prepare the state for homeland security threats by planning, sharing intelligence and coordinating agencies.
+LBR111: Connect job seekers with employers through job placement, training and apprenticeships.
+LBR135: Set the strategy for the state’s job training system, and oversee its federal workforce programs.
+LBR143: Keep workers safe by inspecting workplaces, investigating deaths and complaints, and checking boilers, elevators and amusement rides.
+LBR152: Enforce the laws on minimum wage, overtime, unpaid wages, child labor and family leave, and help employers follow them.
+LBR153: Investigate and rule on complaints of illegal discrimination in jobs, housing, public places and state-funded services.
+LBR161: Settle disputes between unions, workers and employers, and hear appeals of workplace safety citations.
+LBR171: Pay benefits to people who lose their jobs, and collect the employer contributions that fund them.
+LBR183: Oversee workers’ compensation and disability coverage, so people who are hurt or too sick to work get paid.
+LBR812: Hear appeals of state decisions on workers’ compensation, and on boiler and elevator safety.
+LBR901: Collect and publish information on jobs and the labor market for policymakers, training programs and job seekers.
+LBR902: Run the Department of Labor and Industrial Relations, and set up a retirement savings program for private-sector workers.
+LBR903: Fund and coordinate services that help low-income people, immigrants and refugees support themselves.
+LNR101: Manage state-owned land, including its leases and permits, and protect conservation land, beaches and shores.
+LNR102: Give grants to agencies, counties and nonprofits to buy land worth protecting, such as watersheds, coasts, farmland and cultural sites.
+LNR103: Plan how the state can slow climate change and adapt to it, and help farmers improve their soil.
+LNR111: Record deeds and other land documents, so there’s a reliable public record of who owns what.
+LNR141: Develop water supplies for state projects, do engineering work for state agencies and manage geothermal resources.
+LNR172: Manage state forests, including replanting, timber sales and removing dangerous trees, and encourage businesses based on forest products.
+LNR401: Protect and restore fish, coral reefs, streams and other aquatic life, and manage fishing so it lasts.
+LNR402: Protect native plants and animals by restoring habitat, controlling invasive species and fighting wildfires.
+LNR404: Protect Hawaiʻi’s streams and groundwater, and set the rules for who can use the water and how.
+LNR405: Patrol land and sea to enforce the laws that protect natural, cultural and historic resources.
+LNR407: Protect forested watersheds and nature reserves from invasive plants and animals, and support local watershed partnerships.
+LNR801: Run the state’s small boat harbors and launch ramps, register boats, and regulate recreation on the water.
+LNR802: Protect historic and cultural places by reviewing construction projects, keeping inventories and looking after burial sites.
+LNR804: Maintain trails, campgrounds and hunting areas, and manage game animals.
+LNR806: Run and maintain the state parks for visitors, while protecting their natural and cultural sites.
+LNR810: Protect people and property from floods and dam failures through planning, dam safety rules and federal flood insurance.
+LNR906: Run the Department of Land and Natural Resources, including its policy, budget and auditing.
+LNR907: Advise the state on caring for natural and cultural resources, drawing on Native Hawaiian knowledge from each district.
+LNR908: Restore Kahoʻolawe and its waters, protect its cultural sites, and make visits safe from leftover explosives.
+LNR909: Manage the summit lands of Mauna Kea, including access, research, education and protection of the site.
+LTG100: Fill in when the governor is away, and handle legal name changes, certified documents, and publication of state rules and laws.
+PSD402: Run Hālawa prison safely and humanely for inmates at several security levels, and prepare them to return to the community.
+PSD403: Run the minimum-security prison at Kulani on Hawaiʻi Island, and prepare inmates for release with work, schooling and job training.
+PSD404: Run the minimum-security prison at Waiawa on Oʻahu, and prepare inmates for release with work, schooling and treatment programs.
+PSD405: Run Hawaiʻi Island’s jail for people awaiting trial or serving sentences, and help them return to the community.
+PSD406: Run Maui’s jail for people awaiting trial or serving sentences, and help them return to the community.
+PSD407: Run Oʻahu’s jail for people awaiting trial or serving sentences, and help them return to the community.
+PSD408: Run Kauaʻi’s jail for people awaiting trial or serving sentences, and help them return to the community.
+PSD409: Run the women’s prison, which holds women awaiting trial or serving sentences, and prepare them to return to the community.
+PSD410: Assess people when they enter jail, advise judges on bail, and supervise people released before trial.
+PSD420: Run programs inside jails and prisons, including drug and sex offender treatment, classes, job training, law libraries and meals.
+PSD421: Provide medical, dental and mental health care to people in jail and prison.
+PSD422: Give inmates work and job training that help them find jobs after release, while covering its own costs.
+PSD611: Decide minimum prison terms, who is ready for parole, and when parole should be taken away.
+PSD612: Supervise people on parole, help them find jobs and support, and act when they break the rules.
+PSD613: Compensate victims of certain crimes, and collect restitution from inmates and parolees to pay their victims.
+PSD808: House some Hawaiʻi inmates in a private prison in Arizona and the federal detention center in Honolulu, and enforce the contracts.
+PSD900: Run the Department of Corrections and Rehabilitation, including its budget, hiring, staff training and internal investigations.
+TAX100: Make sure people and businesses pay the taxes they owe by auditing their returns and records.
+TAX103: Collect overdue taxes and track down returns that were never filed.
+TAX105: Process tax returns and other tax documents, and answer taxpayers’ questions.
+TAX107: Run the Department of Taxation, and give policymakers data and guidance on taxes.
+TRN102: Run Daniel K. Inouye International Airport in Honolulu, including its airfield, terminals, security and fire crews.
+TRN104: Run two Oʻahu airfields for small private planes, Kawaihāpai and Kalaeloa, so they stay clear of airline traffic in Honolulu.
+TRN111: Run Hilo International Airport, including its airfield, terminal, security and fire crew.
+TRN114: Run Kona’s international airport at Keāhole, including its airfield, terminals, security and fire crew.
+TRN116: Maintain and run Waimea-Kohala Airport, a small airport on Hawaiʻi Island.
+TRN118: Keep up Upolu Airport on Hawaiʻi Island, with maintenance done by the Kona airport’s crew.
+TRN131: Run Kahului Airport on Maui, including its airfield, terminal, security and fire crew.
+TRN133: Maintain and run Hāna Airport in East Maui.
+TRN135: Maintain and run Kapalua Airport in West Maui, including its fire crew.
+TRN141: Run Molokaʻi Airport, including its airfield, terminal, security and fire crew.
+TRN143: Maintain and run the airport at Kalaupapa on Molokaʻi.
+TRN151: Run Lānaʻi Airport, including its airfield, terminal and fire crew.
+TRN161: Run Līhuʻe Airport on Kauaʻi, including its airfield, terminal, security and fire crew.
+TRN163: Maintain Port Allen Airport on Kauaʻi and the buildings its tenants use.
+TRN195: Run the central office for the state’s airports, including planning, leases, budgets and payments on airport debt.
+TRN301: Run Honolulu Harbor so people and cargo move safely, including assigning dock space and collecting fees.
+TRN303: Run Kalaeloa Barbers Point Harbor on Oʻahu so cargo moves safely, including assigning dock space and collecting fees.
+TRN311: Run Hilo Harbor so people and cargo move safely, including assigning dock space and collecting fees.
+TRN313: Run Kawaihae Harbor on Hawaiʻi Island so people and cargo move safely, including assigning dock space and collecting fees.
+TRN331: Run Kahului Harbor on Maui so people and cargo move safely, including assigning dock space and collecting fees.
+TRN333: Keep a pier at Hāna for emergencies, in case a disaster closes the road. It can’t handle commercial cargo now.
+TRN341: Run Kaunakakai Harbor on Molokaʻi so people and cargo move safely, including assigning dock space and collecting fees.
+TRN351: Keep Kaumalapau Harbor on Lānaʻi in good repair, so cargo can move safely.
+TRN361: Run Nāwiliwili Harbor on Kauaʻi so people and cargo move safely, including assigning dock space and collecting fees.
+TRN363: Run Port Allen Harbor on Kauaʻi so people and cargo move safely, including assigning dock space and collecting fees.
+TRN395: Run the central office for the state’s commercial harbors, including planning, engineering, property and payments on harbor debt.
+TRN501: Design, build and maintain state highways on Oʻahu.
+TRN511: Design, build and maintain state highways on Hawaiʻi Island.
+TRN531: Design, build and maintain state highways on Maui, Molokaʻi and Lānaʻi.
+TRN561: Design, build and maintain state highways on Kauaʻi.
+TRN595: Run the central office that plans and oversees state highway work on every island, and make the payments on highway debt.
+TRN597: Make roads safer through the state’s highway safety plan, vehicle inspections, and rules for trucks, buses and commercial drivers.
+TRN695: Manage and redevelop the Aloha Tower area on Honolulu’s waterfront.
+TRN995: Run the Department of Transportation, including planning, budget, hiring and contracts.
+UOH100: Run the state’s main research university, which offers undergraduate, graduate and professional degrees and does research for Hawaiʻi and beyond.
+UOH110: Train doctors and other health professionals, and do medical research.
+UOH115: Study cancer and how to prevent and treat it, with a focus on the people of Hawaiʻi and the Pacific.
+UOH210: Run the university’s Hilo campus, which offers degrees in fields from agriculture and nursing to pharmacy and Hawaiian language.
+UOH220: Help small businesses start and grow with one-on-one advice, workshops and research.
+UOH700: Run the university’s West Oʻahu campus, which offers bachelor’s degrees and certificates.
+UOH800: Run the community colleges, which offer two-year degrees, job training and classes that transfer to a four-year university.
+UOH881: Run the Waikīkī Aquarium, which shows and teaches about sea life and supports research.
+UOH900: Run the university system’s central offices, including policy, budget, technology and legal services for all 10 campuses.
