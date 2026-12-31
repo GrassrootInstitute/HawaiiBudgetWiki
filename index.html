@@ -6,7 +6,7 @@
 <title>HawaiiBudgetWiki</title>
 <meta name="description" content="Hawaii’s state budget, one page for each of its 270 programs. Each page says what the program is supposed to do and what it actually does, what the governor is asking for in fiscal years 2028 and 2029, how its budget, spending and jobs have changed since 2011, whether it met its goals, and what audits, hearings and news reports found. Each is being rated Low, Mid or High on 39 questions, such as empty jobs and unspent money.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="wiki.css?v=bf02543d">
+<link rel="stylesheet" href="wiki.css?v=718e1b81">
 <script>document.documentElement.className = 'js'</script>
 </head>
 <body>
@@ -59,7 +59,7 @@
 <footer class="in"><p id="foot">These pages are the research drafts as of Dec. 22, 2026, written on the governor’s request for fiscal years 2028 and 2029. Underlined numbers open the page or the source note they came from. The ratings are as of Dec. 30, 2026.</p></footer>
 <aside id="src" role="dialog" aria-label="Source" hidden><h2>Where this comes from</h2><button id="shut">Close</button><div id="srcb"></div></aside>
 
-<script src="wiki-data.js?v=bf02543d" onerror="document.documentElement.className = ''"></script>
+<script src="wiki-data.js?v=718e1b81" onerror="document.documentElement.className = ''"></script>
 <script>
 {
 const $ = id => document.getElementById(id), D = window.WIKI || JSON.parse($('data').textContent), by = {sample: D.sample};
@@ -193,13 +193,13 @@ function chapter(c) {
   const pick = D.rests.map(([id, k]) => [dims.find(d => d.id === id), k]).sort((a, b) => KINDS.indexOf(kind(a[0])) - KINDS.indexOf(kind(b[0])));
   for (const [d, k] of pick) if (has(c, k) && !shows[k]) shows[k] = d; // each piece of research appears once, under the lowest rating that rests on it
   const mine = d => (RESTS[d.id] || []).some(k => shows[k] === d), opens = d => R[d.id] || mine(d), later = d => `Not rated yet. Low will mean ${d.low[0].toLowerCase()}${d.low.slice(1)}.`;
-  const name = d => `<i class="k ${kind(d)}"></i>${esc(d.name)}`;
-  const body = d => { const K = RESTS[d.id] || [], k = K.find(k => shows[k] && shows[k] !== d), o = shows[k]; return (R[d.id] ? R[d.id].w : `<p class="mute">${esc(later(d))}</p>`) + K.filter(k => shows[k] === d).map(k => piece(c, k)).join('') + (o ? `<p>${UNDER[k] || 'The yearly numbers are'} under <a href="${url}r${o.id}">${esc(o.name)}</a>.</p>` : ''); };
+  const name = d => `<i class="k ${kind(d)}"></i>${esc(d.name)}`, charts = t => t.replace(/(href="#\w+)\/@(\w+)/g, (_, a, k) => a + (shows[k] ? '/r' + shows[k].id : '')); // a link to a chart opens the rating that holds it
+  const body = d => { const K = RESTS[d.id] || [], k = K.find(k => shows[k] && shows[k] !== d), o = shows[k]; return (R[d.id] ? charts(R[d.id].w) : `<p class="mute">${esc(later(d))}</p>`) + K.filter(k => shows[k] === d).map(k => piece(c, k)).join('') + (o ? `<p>${UNDER[k] || 'The yearly numbers are'} under <a href="${url}r${o.id}">${esc(o.name)}</a>.</p>` : ''); };
   const low = sorted.filter(d => kind(d) === 'low'), rest = sorted.filter(d => kind(d) !== 'low' && opens(d));
   const tally = ks => and(ks.map(k => [sorted.filter(d => kind(d) === k).length, k === 'none' ? 'without enough evidence' : k]).filter(x => x[0]).map(x => x.join(' ')));
   const all = tally(['low', 'mid', 'high', 'none']), others = tally(['mid', 'high', 'none']);
   const note = !all ? 'Nothing is rated yet, so there are no red sections. This is the research so far.' : (low.length ? '' : 'Nothing here is rated low. ') + (others ? `Also rated: ${others}.<span class="wide"> Click one in the ratings list to read it here.</span>` : '');
-  const acts = c.v ? `<p><b>What it actually does</b>${c.v[0].replace(/(href="#\w+)\/@(\w+)/g, (_, a, k) => a + (shows[k] ? '/r' + shows[k].id : ''))}</p>
+  const acts = c.v ? `<p><b>What it actually does</b>${charts(c.v[0])}</p>
 <p class="by">Updated ${c.v[1]}. Related ratings: ${c.v[2].map(id => dims.find(d => d.id === id)).map(d => `<a href="${opens(d) ? url + 'r' : '#ratings/'}${d.id}">${esc(d.name)}</a>`).join(', ')}.</p>
 ` : '';
   const row = d => kind(d) === 'low' ? `<a class="rr low" href="${url}r${d.id}" title="Low"><i class="k low"></i><span>${esc(d.name)}</span></a>` : opens(d) ? `<button class="rr" data-r="${d.id}" aria-expanded="false" title="${says(R[d.id])}"><i class="k ${kind(d)}"></i><span>${esc(d.name)}</span></button>` : `<div class="rr off" data-r="${d.id}" title="${esc(later(d))}"><i class="k"></i><span>${esc(d.name)}</span></div>`;
