@@ -26,8 +26,8 @@ input,select{appearance:none;-webkit-appearance:none;height:2.35rem;font:400 1re
 #q::placeholder{color:var(--mute);opacity:1}
 select{padding-right:2.2rem;background-position:right .8rem center;background-size:.65rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 7' fill='none' stroke='%23333' stroke-width='1.8'%3E%3Cpath d='m1 1 4.5 4.5L10 1'/%3E%3C/svg%3E")}
 
-#home,#list{padding-top:1.6rem}
-#home h1,#list h1{font-size:clamp(1.5rem,1.1rem + 1.3vw,1.9rem)}
+#home,#list,#ops{padding-top:1.6rem}
+#home h1,#list h1,#ops h1{font-size:clamp(1.5rem,1.1rem + 1.3vw,1.9rem)}
 .sub{margin:.4rem 0 0;max-width:60rem;text-wrap:pretty;color:var(--mute)}
 .tools{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.6rem;margin:1.1rem 0 1.2rem}
 .key{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:0;padding:0;list-style:none;font-size:.9rem}
@@ -113,6 +113,10 @@ svg .b{stroke:#8f8f8f;stroke-width:2}svg .a{stroke:var(--ink);stroke-width:2.5}s
 #list h2{font-size:1.25rem;margin-top:2.1rem}
 #list h2+p{margin:.2rem 0 .6rem;color:var(--mute)}
 #list h2+p+.li{border-top:1px solid var(--ink)}
+#ops h2{font-size:1.08rem;margin-top:1.6rem;padding-bottom:.35rem;border-bottom:1px solid var(--ink)}
+#ops a{display:block;padding:.55rem 0;border-bottom:1px solid #e7e7e7;line-height:1.35;color:var(--ink);text-decoration:none}
+#ops a:hover b{text-decoration:underline}#ops b{display:block;font-weight:600}#ops a span{font-size:.88rem;color:var(--mute)}
+section.sec>.meta{margin:.5rem 0 1rem}
 .li{display:grid;grid-template-columns:1.6rem minmax(9.5rem,3fr) minmax(0,8fr) 12.5rem;gap:.15rem 1rem;padding:.6rem 0;border-top:1px solid var(--line);align-items:baseline}
 .li p{margin:0}.li span,.li em{font-style:normal;font-size:.86rem;color:var(--mute)}.li b{font-weight:600}
 
@@ -231,6 +235,6 @@ footer p{max-width:50rem;margin:0;padding-top:.9rem;border-top:1px solid var(--l
 .doc .top .by{margin-top:.3rem}
 .doc .cite{font-size:.92rem;color:var(--mute);overflow-wrap:anywhere}
 .doc dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.35rem 1.2rem;margin:.8rem 0 0;font-size:.92rem}
-.doc .list{list-style:none;margin:.4rem 0 0;padding:0}.doc .list li{padding:.2rem 0}
+.doc .list{list-style:none;margin:.4rem 0 0;padding:0}.doc .list li{padding:.2rem 0}.doc .ops h2{font-size:1.08rem;margin-top:1.6rem;padding-bottom:.35rem;border-bottom:1px solid var(--ink)}
 .doc .rate{margin:.6rem 0 0;padding-top:.6rem;border-top:1px solid var(--line)}
 :target{scroll-margin-top:1rem}.cite:target,.rate:target{background:#e3ebf4;box-shadow:0 0 0 6px #e3ebf4}

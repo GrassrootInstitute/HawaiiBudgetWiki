@@ -6,13 +6,13 @@
 <title>HawaiiBudgetWiki</title>
 <meta name="description" content="Hawaii’s state budget, one page for each of its 270 programs. Each page says what the program is supposed to do and what it actually does, what the governor is asking for in fiscal years 2028 and 2029, how its budget, spending and jobs have changed since 2011, whether it met its goals, and what audits, hearings and news reports found. Each is being rated Low, Mid or High on 39 questions, such as empty jobs and unspent money.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="wiki.css?v=bff13325">
+<link rel="stylesheet" href="wiki.css?v=c10c272f">
 <script>document.documentElement.className = 'js'</script>
 </head>
 <body>
 <header id="top"><div class="in bar">
  <a class="brand" href="#">HawaiiBudgetWiki</a>
- <nav aria-label="Main"><a href="#" id="navP">Programs</a><a href="#ratings" id="navR">Ratings</a></nav>
+ <nav aria-label="Main"><a href="#" id="navP">Programs</a><a href="#ratings" id="navR">Ratings</a><a href="#opinions" id="navO" hidden>Opinions</a></nav>
  <input id="q" type="search" placeholder="Find a program" aria-label="Find a program" autocomplete="off">
 </div></header>
 
@@ -55,11 +55,12 @@
 </div>
 </main>
 <main id="list" class="in" hidden></main>
+<main id="ops" class="in" hidden></main>
 <main id="page" class="in" hidden></main>
 <footer class="in"><p id="foot">These pages are the research drafts as of Dec. 22, 2026, written on the governor’s request for fiscal years 2028 and 2029. Underlined numbers open the page or the source note they came from. The ratings are as of Dec. 30, 2026.</p></footer>
 <aside id="src" role="dialog" aria-label="Source" hidden><h2>Where this comes from</h2><button id="shut">Close</button><div id="srcb"></div></aside>
 
-<script src="wiki-data.js?v=bff13325" onerror="document.documentElement.className = ''"></script>
+<script src="wiki-data.js?v=c10c272f" onerror="document.documentElement.className = ''"></script>
 <script>
 {
 const $ = id => document.getElementById(id), D = window.WIKI || JSON.parse($('data').textContent), by = {sample: D.sample};
@@ -164,7 +165,7 @@ $('page').addEventListener('pointerout', e => { const el = e.target.closest('.pl
 $('page').addEventListener('keydown', e => { const el = e.target.closest('.plot'), d = {ArrowLeft: -1, ArrowRight: 1}[e.key]; if (el && d) { e.preventDefault(); mark(el, Math.max(0, Math.min(NY - 1, +el.dataset.i + d)), 1); } });
 
 const bare = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u02bb‘’'`]/g, ''), words = s => ' ' + bare(s).replace(/[^a-z0-9]+/g, ' ').trim(); // so lihue finds Līhuʻe
-const name = c => c.z ??= bare(c.c + ' ' + c.k + ' ' + c.t + ' ' + c.d), does = c => c.u ??= words(c.p[0]), text = c => c.x ??= bare([c.v ? c.v[0] : '', c.a, c.q, ...Object.values(D.ratings[c.c] || {}).map(r => r.w), ...Object.values(c.b), c.w].join(' ').replace(/<[^>]+>/g, ' '));
+const name = c => c.z ??= bare(c.c + ' ' + c.k + ' ' + c.t + ' ' + c.d), does = c => c.u ??= words(c.p[0]), text = c => c.x ??= bare([c.v ? c.v[0] : '', c.a, c.q, ...(c.e ? [c.e.h, c.e.w, c.e.a, c.e.c] : []), ...Object.values(D.ratings[c.c] || {}).map(r => r.w), ...Object.values(c.b), c.w].join(' ').replace(/<[^>]+>/g, ' '));
 function filter() {
   const q = bare($('q').value.trim()), dep = $('dept').value, w = q.split(/\s+/);
   const inDep = c => !dep || c.d === dep, named = c => w.every(x => name(c).includes(x) || words(x) > ' ' && does(c).includes(words(x))); // its name, or a word that starts like that in what it's supposed to do
@@ -181,6 +182,11 @@ $('dept').addEventListener('change', filter);
 /* the list of ratings */
 $('list').innerHTML = `<h1>The ${dims.length} ratings</h1><p class="sub">Every program gets each of these. A low rating always means look here. The gray note says where the rating will come from.</p>` + G.map((ds, i) => `<h2>${esc(D.groups[i].name)}</h2><p>${esc(D.groups[i].low)}.</p>` +
   ds.map(d => `<div class="li" id="d${d.id}"><span>${num(d)}</span><b>${esc(d.name)}</b><p>${esc(d.low)}</p><em>${esc(D.how[d.how])}</em></div>`).join('')).join('');
+
+/* the list of opinion articles */
+const OPS = D.chapters.filter(c => c.e);
+$('navO').hidden = !OPS.length;
+$('ops').innerHTML = `<h1>${OPS.length} opinion articles</h1><p class="sub">Each one argues that lawmakers should cut or question a program. They’re drafts that aren’t fully vetted.</p>` + [...new Set(OPS.map(c => c.d))].sort().map(d => `<h2>${esc(d)}</h2>` + OPS.filter(c => c.d === d).map(c => `<a href="#${c.c}/opinion"><b>${esc(c.e.h)}</b><span>${esc(c.t)}, ${c.c}</span></a>`).join('')).join('');
 
 /* one program's page: the request and the low ratings are open, and everything else opens on a click */
 const RESTS = {}, UNDER = {spending: 'The spending history is', goals: 'The goals are'}; D.rests.forEach(([id, k]) => (RESTS[id] ??= []).push(k));
@@ -206,12 +212,13 @@ function chapter(c) {
   $('page').innerHTML = `<div class="cols"><article>${c.r ? '<p class="sample"><b>Sample page.</b> The program, numbers and ratings are made up to show how a finished page will look.</p>' : ''}
 <p class="crumb"><a href="#${mode}">All programs</a> / ${esc(c.d)}</p><h1>${esc(c.t)}</h1>${c.r ? '' : `<p class="pcode">${c.c}</p>`}
 <div class="top"><p><b>What it’s supposed to do</b>${esc(c.p[0])}${c.p[1] ? ` <a class="own" href="${c.p[1]}" target="_blank" rel="noopener">${c.p[2] ? 'In the state’s words, from last year’s budget' : 'In the state’s words'}</a>` : ''}</p>
-${acts}<p><b>What lawmakers should do</b>${c.a}</p></div>${c.r ? '' : `<p class="meta">${esc(c.s)} on the governor’s request for fiscal years 2028 and 2029.${D.open ? ` <a href="${c.c}.html">Plain page for bots</a>` : ''}</p>`}
+${acts}<p><b>What lawmakers should do</b>${c.e ? c.e.a : c.a}</p></div>${c.r ? '' : `<p class="meta">${esc(c.s)} on the governor’s request for fiscal years 2028 and 2029.${D.open ? ` <a href="${c.c}.html">Plain page for bots</a>` : ''}</p>`}
 <a class="strip" href="${url}more"><span>${dims.map(d => `<i class="k ${kind(d)}"></i>`).join('')}</span><b>${all || 'None rated yet'}</b></a>
-<section class="sec" id="request"><h2>The governor’s request</h2>${c.q}</section>
+${c.e ? `<section class="sec" id="opinion"><h2>${esc(c.e.h)}</h2><p class="meta">Opinion. This is a draft that isn’t fully vetted. ${c.e.on}</p>${c.e.w}</section>
+` : ''}<section class="sec" id="request"><h2>The governor’s request</h2>${c.q}</section>
 ${low.map(d => `<section class="sec" id="r${d.id}"><h2>${name(d)}<span>Low</span></h2>${body(d)}</section>`).join('')}
 <section id="more"${all ? '' : ' class="all"'}>${note ? `<p class="note">${note}</p>` : ''}${rest.map(d => fold('r' + d.id, name(d), R[d.id] ? says(R[d.id]) : '', body(d))).join('')}
-${fold('case', 'The case for limited government', '', c.w)}
+${fold('case', 'The case for limited government', '', c.e ? c.e.c : c.w)}
 ${fold('sources', 'Sources', '', `<ol>${Object.entries(c.n).map(([n, t]) => `<li value="${n}">${t}</li>`).join('')}</ol>`)}
 ${fold('changes', 'Changes to this page', '', `<p>When the House, Senate and final drafts come out, this list will say which problems got fixed, which are still there and which came back.</p><dl>${c.g.map(([d, m]) => `<dt>${d}</dt><dd>${esc(m)}</dd>`).join('')}</dl>`)}</section>
 <div class="next">${A ? `<a href="#${A.c}">Previous: ${esc(A.t)}</a>` : '<i></i>'}${Z ? `<a href="#${Z.c}">Next: ${esc(Z.t)}</a>` : ''}</div></article>
@@ -236,10 +243,10 @@ function nav(h) { try { history.pushState(null, '', '#' + h); } catch (e) {} go(
 function go(h) {
   const [a, b] = decodeURIComponent(h).split('/'); shut();
   if (view === 'home') homeY[mode] = scrollY;
-  view = a === 'ratings' ? 'list' : by[a] ? 'page' : 'home';
+  view = a === 'ratings' ? 'list' : a === 'opinions' && OPS.length ? 'ops' : by[a] ? 'page' : 'home';
   if (view === 'home') { mode = a === 'over-time' ? a : ''; if (mode) timeTable(); $('t').hidden = $('key').hidden = !!mode; $('tt').hidden = !mode; [$('ttl').textContent, $('sofar').innerHTML] = HEAD()[mode]; $('asR').ariaCurrent = mode ? null : 'true'; $('asT').ariaCurrent = mode ? 'true' : null; }
-  ['home', 'list', 'page'].forEach(v => $(v).hidden = v !== view);
-  $('navP').href = '#' + mode; $('navP').ariaCurrent = view === 'home' ? 'page' : null; $('navR').ariaCurrent = view === 'list' ? 'page' : null;
+  ['home', 'list', 'ops', 'page'].forEach(v => $(v).hidden = v !== view);
+  $('navP').href = '#' + mode; $('navP').ariaCurrent = view === 'home' ? 'page' : null; $('navR').ariaCurrent = view === 'list' ? 'page' : null; $('navO').ariaCurrent = view === 'ops' ? 'page' : null;
   document.title = view === 'page' ? by[a].t + ' | HawaiiBudgetWiki' : 'HawaiiBudgetWiki';
   if (view === 'page' && here !== a) { here = a; chapter(by[a]); }
   if (view !== 'page') here = '';

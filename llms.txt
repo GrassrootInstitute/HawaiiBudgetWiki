@@ -16,6 +16,7 @@ How to read the numbers:
 - [The 39 ratings](https://grassrootinstitute.github.io/HawaiiBudgetWiki/ratings.html): what each one looks at, what Low means and links to the programs with each grade so far
 - [Every grade](https://grassrootinstitute.github.io/HawaiiBudgetWiki/grades.csv): one row per program and one column per rating. The columns are numbered 1 to 40, with no 34. L is Low, M is Mid, H is High, N is not enough evidence and blank is not rated yet. The reasons are on each program's page
 - [Purposes](https://grassrootinstitute.github.io/HawaiiBudgetWiki/purposes.txt): what each program is supposed to do, one line each
+- [Opinion articles](https://grassrootinstitute.github.io/HawaiiBudgetWiki/opinions.html): 32 drafts that aren't fully vetted, each arguing that lawmakers should cut or question a program. The full article is near the top of the program's page
 
 ## Accounting & General Services
 
